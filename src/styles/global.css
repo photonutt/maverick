@@ -7,21 +7,23 @@
   --nav-height: 64px;
 
   --color-background: hsl(0 0% 100%); /* #ffffff */
-  --color-foreground: hsl(214 50% 18%); /* #172b45 */
-  --color-muted-foreground: hsl(218 13% 41%); /* #5b6576 */
-  --color-border: hsl(225 27% 91%); /* #e2e5ee */
-  --color-surface: hsl(236 40% 96%); /* #f1f1f9 */
-  --color-primary: hsl(19 100% 54%); /* #ff5f14 */
+  --color-foreground: hsl(222 47% 11%); /* #0f172a */
+  --color-muted-foreground: hsl(215 19% 35%); /* #475569 */
+  --color-border: hsl(214 32% 85%); /* #cbd5e1 */
+  --color-surface: hsl(210 40% 96%); /* #f1f5f9 */
+  --color-primary: hsl(0 72% 51%); /* #dc2626 */
   --color-primary-foreground: hsl(0 0% 100%); /* #ffffff */
-  --color-primary-hover: hsl(19 100% 44%); /* #e04700 */
-  --color-secondary: hsl(214 50% 18%); /* #172b45 */
+  --color-primary-hover: hsl(0 73% 42%); /* #b91c1c */
+  --color-secondary: hsl(222 47% 11%); /* #0f172a */
   --color-secondary-foreground: hsl(0 0% 100%); /* #ffffff */
-  --color-secondary-hover: hsl(214 50% 8%); /* #0a131f */
-  --color-dark-background: hsl(215 56% 13%); /* #0f1e34 */
+  --color-secondary-hover: hsl(229 84% 5%); /* #020617 */
+  --color-dark-background: hsl(222 47% 11%); /* #0f172a */
   --color-dark-foreground: hsl(0 0% 100%); /* #ffffff */
   --color-dark-muted-foreground: hsl(0 0% 100% / 0.75); /* #ffffff */
   --color-dark-border: hsl(0 0% 100% / 0.14); /* #ffffff */
-  --color-accent: hsl(19 100% 54%); /* #ff5f14 */
+  --color-accent: hsl(0 72% 51%); /* #dc2626 */
+  --color-royal: hsl(217 91% 53%); /* #2563eb */
+  --color-gold: hsl(38 92% 50%); /* #f59e0b */
   --text-h1: clamp(2rem, 0.9rem + 3.6vw, 4rem);
   --text-h2: clamp(1.625rem, 1.1rem + 1.8vw, 2.5rem);
   --text-h3: clamp(1.25rem, 1.05rem + 0.7vw, 1.625rem);
@@ -31,6 +33,8 @@
 
 @theme {
   --color-accent: var(--color-accent);
+  --color-royal: var(--color-royal);
+  --color-gold: var(--color-gold);
   /* Mirrors only: set colour values in :root above, never here. */
   --font-sans: var(--font-sans);
 

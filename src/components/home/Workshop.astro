@@ -16,7 +16,7 @@ const reviews = [
 ];
 ---
 
-<section class="bg-surface py-20 md:py-24" data-ps="src/components/home/Workshop.astro:clh32y">
+<section class="bg-white py-20 md:py-24" data-ps="src/components/home/Workshop.astro:clh32y">
   <div class="mx-auto max-w-[1200px] px-5" data-ps="src/components/home/Workshop.astro:y3kq44">
     <div class="flex flex-col gap-8 md:flex-row md:items-end md:justify-between" data-ps="src/components/home/Workshop.astro:y3kq45">
       <div class="max-w-[640px]" data-ps="src/components/home/Workshop.astro:y3kq46">
@@ -52,7 +52,7 @@ const reviews = [
     <div class="flex flex-col items-center px-5 text-center" data-ps="src/components/home/Workshop.astro:exta23">
       <div class="flex items-center gap-3" data-ps="src/components/home/Workshop.astro:exta22">
         <span class="h-[2px] w-6 rounded-full bg-primary" data-ps="src/components/home/Workshop.astro:yx9zs8"></span>
-        <span class="text-[14px] font-medium text-primary" data-ps="src/components/home/Workshop.astro:yx9zs9">Customer reviews</span>
+        <span class="text-[14px] font-medium text-white" data-ps="src/components/home/Workshop.astro:yx9zs9">Customer reviews</span>
         <span class="h-[2px] w-6 rounded-full bg-primary" data-ps="src/components/home/Workshop.astro:yx9zsa"></span>
       </div>
       <h2 class="mt-4 text-[36px] font-semibold leading-[1.1] tracking-[-0.02em] text-white md:text-[46px] md:leading-[50.6px] md:tracking-[-0.92px]" data-ps="src/components/home/Workshop.astro:x8m6gq">Drivers Who Put Their Trust in Us</h2>
@@ -61,8 +61,8 @@ const reviews = [
 
     <div id="reviews-track" class="mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-5 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" data-ps="src/components/home/Workshop.astro:exta21">
       {reviews.map((r, __psIdx) => (
-        <article class="flex w-[300px] shrink-0 snap-start flex-col rounded-[20px] bg-white p-7 text-foreground md:w-[360px]" data-ps={`src/components/home/Workshop.astro:ene2wr-${__psIdx}`}>
-          <div class="flex gap-1 text-primary" aria-label="5 out of 5 stars" data-ps={`src/components/home/Workshop.astro:exta20-${__psIdx}`}>
+        <article class="flex w-[300px] shrink-0 snap-start flex-col rounded-[20px] border-t-[3px] border-gold bg-white p-7 text-foreground md:w-[360px]" data-ps={`src/components/home/Workshop.astro:ene2wr-${__psIdx}`}>
+          <div class="flex gap-1 text-gold" aria-label="5 out of 5 stars" data-ps={`src/components/home/Workshop.astro:exta20-${__psIdx}`}>
             {[0, 1, 2, 3, 4].map(() => (
               <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
             ))}
@@ -73,11 +73,11 @@ const reviews = [
               {r.avatar ? (
                 <img src={r.avatar} alt={`Portrait of ${r.name}`} width="40" height="40" loading="lazy" class="h-10 w-10 rounded-full object-cover" data-ps={`src/components/home/Workshop.astro:vlblsk-${__psIdx}`} />
               ) : (
-                <span class="grid h-10 w-10 place-items-center rounded-full bg-primary text-[16px] font-semibold text-white" data-ps={`src/components/home/Workshop.astro:yx9zsb-${__psIdx}`}>S</span>
+                <span class="grid h-10 w-10 place-items-center rounded-full bg-royal text-[16px] font-semibold text-white" data-ps={`src/components/home/Workshop.astro:yx9zsb-${__psIdx}`}>S</span>
               )}
               <span class="text-[15px] font-semibold text-foreground" data-ps={`src/components/home/Workshop.astro:yx9zsc-${__psIdx}`}>{r.name}</span>
             </div>
-            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21c3-1 5-4 5-8V6H3v7h4M14 21c3-1 5-4 5-8V6h-5v7h4"/></svg>
+            <svg class="h-6 w-6 text-royal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21c3-1 5-4 5-8V6H3v7h4M14 21c3-1 5-4 5-8V6h-5v7h4"/></svg>
           </div>
         </article>
       ))}

@@ -21,8 +21,8 @@ const services = [
   <div class="mx-auto grid max-w-[1200px] grid-cols-1 gap-5 px-5 md:grid-cols-2 xl:grid-cols-4" data-ps="src/components/home/Features.astro:e0j4ys">
     {features.map((f, __psIdx) => (
       <div class="rounded-[20px] border border-border bg-white p-7" data-ps={`src/components/home/Features.astro:e0j4yr-${__psIdx}`}>
-        <div class="grid h-14 w-14 place-items-center rounded-[16px] bg-surface" data-ps={`src/components/home/Features.astro:e0j4yq-${__psIdx}`}>
-          <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={f.icon} />
+        <div class="grid h-14 w-14 place-items-center rounded-[16px] bg-royal" data-ps={`src/components/home/Features.astro:e0j4yq-${__psIdx}`}>
+          <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={f.icon} />
         </div>
         <h2 class="mt-6 text-[22px] font-semibold leading-[28.6px] text-foreground" data-ps={`src/components/home/Features.astro:u0m93z-${__psIdx}`}>{f.title}</h2>
         <p class="mt-2 text-[16px] leading-[25.6px] text-muted-foreground" data-ps={`src/components/home/Features.astro:13ykri-${__psIdx}`}>{f.text}</p>
