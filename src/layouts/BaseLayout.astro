@@ -38,6 +38,9 @@ const htmlLang = lang ?? Astro.currentLocale ?? SITE.lang;
     />
     <!-- Mark JS as enabled immediately -->
     <script is:inline>document.documentElement.classList.add('js');</script>
+    <!-- Cloudflare Web Analytics -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2cc96fd962a74cc495658aa14d9d9920"}'></script>
+    <!-- End Cloudflare Web Analytics -->
   </head>
     <body data-ps="src/layouts/BaseLayout.astro:4vj8al">
       <a

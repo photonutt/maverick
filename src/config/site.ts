@@ -1,8 +1,9 @@
 export const SITE = {
-  name: 'Maverick',
-  title: 'Maverick',
+  name: "Maverick's Car Care",
+  title: "Maverick's Car Care | Auto Repair in Statesboro, GA",
+  lang: 'en-US',
   description:
-    'Maverick',
+    'Auto repair and vehicle maintenance in Statesboro, GA. Clear explanations, honest recommendations, and customer approval before additional repairs.',
   url:
     (typeof process !== 'undefined' && process.env.SITE_URL) ||
     'https://example.com',
