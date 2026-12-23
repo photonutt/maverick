@@ -23,7 +23,7 @@
   --color-dark-border: hsl(0 0% 100% / 0.14); /* #ffffff */
   --color-accent: hsl(0 72% 51%); /* #dc2626 */
   --color-royal: hsl(217 91% 53%); /* #2563eb */
-  --color-gold: hsl(38 92% 50%); /* #f59e0b */
+  --color-gold: hsl(217 91% 53%); /* #2563eb */
   --text-h1: clamp(2rem, 0.9rem + 3.6vw, 4rem);
   --text-h2: clamp(1.625rem, 1.1rem + 1.8vw, 2.5rem);
   --text-h3: clamp(1.25rem, 1.05rem + 0.7vw, 1.625rem);
