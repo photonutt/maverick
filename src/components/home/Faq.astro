@@ -1,0 +1,105 @@
+---
+// FAQ question list and closing call-to-action banner
+const questions = [
+  {
+    q: 'How do I book a service?',
+    a: "You can request an appointment using the form on this page, call us at (912) 259-9952, or stop by the shop during business hours (Mon–Fri, 8:00 AM–5:30 PM).",
+  },
+  {
+    q: 'Do I need to know exactly what is wrong with my car?',
+    a: "No. Tell us what symptoms you're noticing—like a warning light, noise, leak, or handling issue—and we'll explain what checks are needed before any repair work begins.",
+  },
+  {
+    q: 'Will I receive an estimate before repairs?',
+    a: "Yes. We review our inspection findings and give you a clear estimate to approve before starting any agreed repairs.",
+  },
+  {
+    q: 'Can I wait while my car is being serviced?',
+    a: "For quick maintenance like oil changes or basic inspections, yes. For longer diagnostics or repairs, we'll let you know the expected timeframe ahead of time so you can plan pickup or drop-off.",
+  },
+  {
+    q: 'What vehicles do you work on?',
+    a: "We service most everyday domestic and import cars, SUVs, and light trucks.",
+  },
+];
+---
+
+<section class="bg-white py-20 md:py-24" data-ps="src/components/home/Faq.astro:fa4eht">
+  <div class="mx-auto grid max-w-[1200px] gap-12 px-5 lg:grid-cols-[1fr_1.1fr] lg:gap-16" data-ps="src/components/home/Faq.astro:9riuuv">
+    <div data-ps="src/components/home/Faq.astro:9riuuu">
+      <div class="flex items-center gap-3" data-ps="src/components/home/Faq.astro:9riuut">
+        <span class="h-[2px] w-6 rounded-full bg-primary" data-ps="src/components/home/Faq.astro:dfjk16"></span>
+        <span class="text-[14px] font-medium text-primary" data-ps="src/components/home/Faq.astro:dfjk15">FAQ</span>
+      </div>
+      <h2 class="mt-4 text-[36px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px] md:leading-[50.6px] md:tracking-[-0.92px]" data-ps="src/components/home/Faq.astro:cg7w3t">Questions<br />Drivers Often Ask</h2>
+      <p class="mt-4 max-w-[360px] text-[16px] leading-[25.6px] text-muted-foreground" data-ps="src/components/home/Faq.astro:1zdcrp">Can't find what you're looking for? Get in touch and our team will help.</p>
+      <a href="/contact" class="mt-8 inline-flex h-[48px] items-center gap-[10px] rounded-full bg-secondary px-[30px] text-[16px] font-medium text-secondary-foreground no-underline shadow-[0_10px_24px_-10px_rgba(23,43,69,0.6)]" data-ps="src/components/home/Faq.astro:54kjx7">
+        <span class="h-2 w-2 rounded-full bg-primary" data-ps="src/components/home/Faq.astro:dfjk14"></span>
+        <span data-ps="src/components/home/Faq.astro:dfjk13">Contact Us</span>
+      </a>
+    </div>
+
+    <div class="flex flex-col gap-3" data-ps="src/components/home/Faq.astro:9riuus">
+      {questions.map((item, i) => (
+        <div class="rounded-[20px] border border-border bg-white" data-ps={`src/components/home/Faq.astro:9riuur-${i}`}>
+          <button
+            type="button"
+            id={`faq-question-${i}`}
+            aria-expanded="false"
+            aria-controls={`faq-answer-${i}`}
+            data-faq-toggle
+            class="flex w-full items-center justify-between gap-4 rounded-[20px] px-6 py-5 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+           data-ps={`src/components/home/Faq.astro:8q1gfp-${i}`}>
+            <span class="text-[16px] font-medium text-foreground" data-ps={`src/components/home/Faq.astro:dfjk12-${i}`}>{item.q}</span>
+            <span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-surface" data-ps={`src/components/home/Faq.astro:dfjk0g-${i}`}>
+              <svg data-faq-icon class="h-4 w-4 text-foreground transition-transform duration-300 ease-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div
+            id={`faq-answer-${i}`}
+            role="region"
+            aria-labelledby={`faq-question-${i}`}
+            data-faq-panel
+            class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out"
+           data-ps={`src/components/home/Faq.astro:9riuup1-${i}`}>
+            <div class="overflow-hidden" data-ps={`src/components/home/Faq.astro:9riuuo1-${i}`}>
+              <p class="px-6 pb-5 text-[16px] leading-[25.6px] text-muted-foreground" data-ps={`src/components/home/Faq.astro:i9liog-${i}`}>{item.a}</p>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-faq-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      const panel = document.getElementById(btn.getAttribute('aria-controls') ?? '');
+      panel?.classList.toggle('grid-rows-[1fr]', !isOpen);
+      panel?.classList.toggle('grid-rows-[0fr]', isOpen);
+      btn.querySelector('[data-faq-icon]')?.classList.toggle('rotate-45', !isOpen);
+    });
+  });
+</script>
+  </div>
+</section>
+
+<section class="bg-white pb-20 md:pb-24" data-ps="src/components/home/Faq.astro:fa4ehs">
+  <div class="isolate relative mx-auto max-w-[1200px] overflow-hidden rounded-[20px] px-6 py-20 text-center md:py-24" data-ps="src/components/home/Faq.astro:9riuuq">
+    <img src="https://pagesmith-cdn.com/dfa35066/images/4IDdUIupCfJpW9Ftsx5NyPKTM-3fa94f-512.webp" alt="" width="1600" height="1200" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover" data-ps="src/components/home/Faq.astro:l31gvv" />
+    <div class="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(15,31,53,0.82)_0%,rgba(15,31,53,0.9)_100%)]" data-ps="src/components/home/Faq.astro:9riuup"></div>
+    <h2 class="text-[36px] font-semibold leading-[1.1] tracking-[-0.02em] text-white md:text-[46px] md:tracking-[-0.92px]" data-ps="src/components/home/Faq.astro:cg7w3s">Let's Get Your Car Running Right.</h2>
+    <p class="mt-4 text-[18px] text-[rgba(255,255,255,0.75)]" data-ps="src/components/home/Faq.astro:1zdcro">Tell us what your vehicle needs and our team will help you plan the next step.</p>
+    <div class="mt-8 flex flex-wrap items-center justify-center gap-[10px]" data-ps="src/components/home/Faq.astro:9riuuo">
+      <a href="https://cal.com/maverickscarcare" target="_blank" rel="noopener" class="inline-flex h-[48px] items-center gap-[10px] rounded-full bg-primary px-[30px] text-[16px] font-medium text-primary-foreground no-underline shadow-[0_10px_24px_-10px_rgba(255,94,20,0.7)] transition-colors hover:bg-primary-hover" data-ps="src/components/home/Faq.astro:54kjx8">
+        <span class="h-2 w-2 rounded-full bg-white/90" data-ps="src/components/home/Faq.astro:dfjk0f"></span>
+        <span data-ps="src/components/home/Faq.astro:dfjk0e">Book Maintenance</span>
+      </a>
+      <a href="tel:+19122599952" class="inline-flex h-[48px] items-center gap-[10px] rounded-full border-[1.5px] border-[rgba(255,255,255,0.35)] bg-[rgba(255,255,255,0.08)] px-[30px] text-[16px] font-medium text-white no-underline backdrop-blur-[8px]" data-ps="src/components/home/Faq.astro:54kjx9">
+        <span class="h-2 w-2 rounded-full bg-primary" data-ps="src/components/home/Faq.astro:dfjk0d"></span>
+        <span data-ps="src/components/home/Faq.astro:dfjk0c">Call +1 (912) 259-9952</span>
+      </a>
+    </div>
+  </div>
+</section>

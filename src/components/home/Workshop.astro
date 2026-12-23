@@ -1,0 +1,107 @@
+---
+// Workshop gallery and customer reviews carousel (native scroll with previous/next controls)
+const photos = [
+  { title: 'Routine maintenance', image: 'https://pagesmith-cdn.com/dfa35066/images/uTl4S59zcTMtqmMn3IgYMKjBNQU-c7ae76-512.webp' },
+  { title: 'Diagnostic checks', image: 'https://pagesmith-cdn.com/dfa35066/images/C8oa24iBJASmwjCgsmU36iXML4-b1dd8b-512.webp' },
+  { title: 'Brake inspection', image: 'https://pagesmith-cdn.com/dfa35066/images/XqF1TMp1uU8LJVMVCqmxMBBfgU-63e25d-512.webp' },
+  { title: 'Engine assessment', image: 'https://pagesmith-cdn.com/dfa35066/images/t1ruAX8TtDzsTS16yxKB3KC3U-a22d02-1536.webp' },
+];
+const reviews = [
+  { name: 'Ben LaGrange', avatar: 'https://pagesmith-cdn.com/dfa35066/images/4lf1QeF29KRCqhpRrsJCNDrB1A-1472c6-90.webp', text: "Mavericks has always done me right. A local shop with mechanics and employees who care. I don't shop around anymore, they are my go to. Fast and dependable. It's so nice to have a mechanic you can trust. They won't let you down." },
+  { name: 'Lacey White', avatar: 'https://pagesmith-cdn.com/dfa35066/images/m99xiYBbMJppNlzJGPx5QakWWy0-002d66-90.webp', text: 'That shop is exactly what a mechanic shop should be friendly genuine connections people that know what they are doing and good honest work love this shop and wish nothing but the best' },
+  { name: 'Marcela Niles', avatar: 'https://pagesmith-cdn.com/dfa35066/images/e7wEOUdN0rAwH1NeAmGZmVMbfw-be0bd9-90.webp', text: "Maverick's was super communicative and helpful with repairing the damage another shop's service did to my car. They were reachable and finished the job quick, during a holiday weekend. Thank you for always being kind and honest!" },
+  { name: 'Susan Boyer', avatar: '', text: 'Bill and Laura are wonderful at assuring me, an older single woman by giving me the security of knowing the diagnosis, suggested repairs, and price are true, necessary and will be performed by service technicians under Bills direction. This gives me peace of mind that my older vehicle is safe to drive and in good working condition.' },
+  { name: 'Sergio Arreguin', avatar: 'https://pagesmith-cdn.com/dfa35066/images/zAlDeZfsBwYjTBWn7jRv9rXwAY-a75c54-90.webp', text: "Absolutely spectacular customer service. Great work on my 06 Ranger. Great service, honest, and upfront about everything. Bill is a master mechanic and the entire team was great to interact with. Small shop but great experience. While I waited in the lobby for my truck, getting to see their interaction with several customers that walked in, I could see that they were genuinely interested in serving their customers and their vehicles' needs rather than \"taking them for all they're worth\"." },
+  { name: 'Jerry Pierce', avatar: 'https://pagesmith-cdn.com/dfa35066/images/kvqlQ9jyOAgI11TBZq3Fh35UJg-9da70b-90.webp', text: "I'm very satisfied with the service that was given. Staff was very helpful and considerate. I will continue to use this shop for future needs and will tell my friends and family about my experience." },
+];
+---
+
+<section class="bg-surface py-20 md:py-24" data-ps="src/components/home/Workshop.astro:clh32y">
+  <div class="mx-auto max-w-[1200px] px-5" data-ps="src/components/home/Workshop.astro:y3kq44">
+    <div class="flex flex-col gap-8 md:flex-row md:items-end md:justify-between" data-ps="src/components/home/Workshop.astro:y3kq45">
+      <div class="max-w-[640px]" data-ps="src/components/home/Workshop.astro:y3kq46">
+        <div class="flex items-center gap-3" data-ps="src/components/home/Workshop.astro:exta26">
+          <span class="h-[2px] w-6 rounded-full bg-primary" data-ps="src/components/home/Workshop.astro:yx9zri"></span>
+          <span class="text-[14px] font-medium text-primary" data-ps="src/components/home/Workshop.astro:yx9zrj">Inside the workshop</span>
+        </div>
+        <h2 class="mt-4 text-[36px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px] md:leading-[50.6px] md:tracking-[-0.92px]" data-ps="src/components/home/Workshop.astro:x8m6gr">A Closer Look at Our Workshop</h2>
+        <p class="mt-4 text-[16px] leading-[25.6px] text-muted-foreground" data-ps="src/components/home/Workshop.astro:4vx9yl">From routine checks to fault investigation, every job starts with understanding the vehicle and the driver's concern. Our process is designed to keep you informed from check-in to pickup.</p>
+      </div>
+      <a href="tel:+19122599952" class="inline-flex h-[48px] shrink-0 items-center gap-[10px] self-start rounded-full bg-secondary px-[30px] text-[16px] font-medium text-secondary-foreground no-underline shadow-[0_10px_24px_-10px_rgba(23,43,69,0.6)] md:self-auto" data-ps="src/components/home/Workshop.astro:280mqd">
+        <span class="h-2 w-2 rounded-full bg-primary" data-ps="src/components/home/Workshop.astro:yx9zrk"></span>
+        <span data-ps="src/components/home/Workshop.astro:yx9zs6">Call (912) 259-9952</span>
+      </a>
+    </div>
+
+    <div class="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4" data-ps="src/components/home/Workshop.astro:exta25">
+      {photos.map((p, __psIdx) => (
+        <figure class="relative overflow-hidden rounded-[20px]">
+          <img src={p.image} alt={p.title} width="1600" height="1067" loading="lazy" class="aspect-[3/4] w-full object-cover" data-ps={`src/components/home/Workshop.astro:vlblsj-${__psIdx}`} />
+          <figcaption class="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-[14px] font-medium text-foreground">
+            <span class="h-2 w-2 rounded-full bg-primary" data-ps={`src/components/home/Workshop.astro:yx9zs7-${__psIdx}`}></span>
+            {p.title}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="bg-dark-background py-20 text-dark-foreground md:py-24" data-ps="src/components/home/Workshop.astro:clh32z">
+  <div class="mx-auto max-w-[1200px]" data-ps="src/components/home/Workshop.astro:exta24">
+    <div class="flex flex-col items-center px-5 text-center" data-ps="src/components/home/Workshop.astro:exta23">
+      <div class="flex items-center gap-3" data-ps="src/components/home/Workshop.astro:exta22">
+        <span class="h-[2px] w-6 rounded-full bg-primary" data-ps="src/components/home/Workshop.astro:yx9zs8"></span>
+        <span class="text-[14px] font-medium text-primary" data-ps="src/components/home/Workshop.astro:yx9zs9">Customer reviews</span>
+        <span class="h-[2px] w-6 rounded-full bg-primary" data-ps="src/components/home/Workshop.astro:yx9zsa"></span>
+      </div>
+      <h2 class="mt-4 text-[36px] font-semibold leading-[1.1] tracking-[-0.02em] text-white md:text-[46px] md:leading-[50.6px] md:tracking-[-0.92px]" data-ps="src/components/home/Workshop.astro:x8m6gq">Drivers Who Put Their Trust in Us</h2>
+      <p class="mt-4 text-[16px] text-[rgba(255,255,255,0.75)]" data-ps="src/components/home/Workshop.astro:4vx9yk">We believe good service starts with listening, explaining, and treating every vehicle with care.</p>
+    </div>
+
+    <div id="reviews-track" class="mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-5 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" data-ps="src/components/home/Workshop.astro:exta21">
+      {reviews.map((r, __psIdx) => (
+        <article class="flex w-[300px] shrink-0 snap-start flex-col rounded-[20px] bg-white p-7 text-foreground md:w-[360px]" data-ps={`src/components/home/Workshop.astro:ene2wr-${__psIdx}`}>
+          <div class="flex gap-1 text-primary" aria-label="5 out of 5 stars" data-ps={`src/components/home/Workshop.astro:exta20-${__psIdx}`}>
+            {[0, 1, 2, 3, 4].map(() => (
+              <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            ))}
+          </div>
+          <p class="mt-4 flex-1 text-[15px] leading-[24px] text-foreground" data-ps={`src/components/home/Workshop.astro:4vx9yj-${__psIdx}`}>"{r.text}"</p>
+          <div class="mt-5 flex items-center justify-between border-t border-border pt-4" data-ps={`src/components/home/Workshop.astro:exta1z-${__psIdx}`}>
+            <div class="flex items-center gap-3" data-ps={`src/components/home/Workshop.astro:exta1y-${__psIdx}`}>
+              {r.avatar ? (
+                <img src={r.avatar} alt={`Portrait of ${r.name}`} width="40" height="40" loading="lazy" class="h-10 w-10 rounded-full object-cover" data-ps={`src/components/home/Workshop.astro:vlblsk-${__psIdx}`} />
+              ) : (
+                <span class="grid h-10 w-10 place-items-center rounded-full bg-primary text-[16px] font-semibold text-white" data-ps={`src/components/home/Workshop.astro:yx9zsb-${__psIdx}`}>S</span>
+              )}
+              <span class="text-[15px] font-semibold text-foreground" data-ps={`src/components/home/Workshop.astro:yx9zsc-${__psIdx}`}>{r.name}</span>
+            </div>
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21c3-1 5-4 5-8V6H3v7h4M14 21c3-1 5-4 5-8V6h-5v7h4"/></svg>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <div class="mt-10 flex justify-center gap-4" data-ps="src/components/home/Workshop.astro:exta1x">
+      <button type="button" data-reviews-prev class="grid h-11 w-11 place-items-center rounded-full border border-[rgba(255,255,255,0.2)] text-white transition-colors hover:bg-white/10" aria-label="Previous review" data-ps="src/components/home/Workshop.astro:k53o51">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+      </button>
+      <button type="button" data-reviews-next class="grid h-11 w-11 place-items-center rounded-full border border-[rgba(255,255,255,0.2)] text-white transition-colors hover:bg-white/10" aria-label="Next review" data-ps="src/components/home/Workshop.astro:k53o50">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<script>
+  const track = document.getElementById('reviews-track');
+  function step(dir: number) {
+    if (!track) return;
+    const card = track.firstElementChild as HTMLElement | null;
+    const distance = card ? card.offsetWidth + 20 : 320;
+    track.scrollBy({ left: dir * distance, behavior: 'smooth' });
+  }
+  document.querySelector('[data-reviews-prev]')?.addEventListener('click', () => step(-1));
+  document.querySelector('[data-reviews-next]')?.addEventListener('click', () => step(1));
+</script>

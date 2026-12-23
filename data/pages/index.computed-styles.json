@@ -1,0 +1,2208 @@
+{
+  "viewportWidth": 1920,
+  "pageBackground": {
+    "type": "color",
+    "value": "rgb(255, 255, 255)"
+  },
+  "fontSmoothing": "antialiased",
+  "isElementor": false,
+  "sectionThemes": [
+    {
+      "background": "rgb(255, 255, 255)",
+      "textColor": "rgb(255, 255, 255)",
+      "headings": [
+        {
+          "tag": "h1",
+          "fontSize": "64px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(255, 255, 255)",
+          "text": "Reliable Car Care. Without the Guesswork.",
+          "textTransform": "none",
+          "letterSpacing": "-1.28px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "22px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(23, 43, 69)",
+          "text": "Tell Us About Your Vehicle",
+          "textTransform": "none",
+          "letterSpacing": "-0.22px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "22px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(23, 43, 69)",
+          "text": "Straightforward Advice",
+          "textTransform": "none",
+          "letterSpacing": "-0.22px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "22px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(23, 43, 69)",
+          "text": "Quality-Focused Work",
+          "textTransform": "none",
+          "letterSpacing": "-0.22px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "22px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(23, 43, 69)",
+          "text": "Service for Everyday Drivers",
+          "textTransform": "none",
+          "letterSpacing": "-0.22px",
+          "textAlign": "start"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "14px",
+        "color": "rgba(255, 255, 255, 0.75)",
+        "lineHeight": "16.8px",
+        "textAlign": "start"
+      },
+      "buttons": [
+        {
+          "backgroundColor": "rgb(255, 94, 20)",
+          "color": "rgb(0, 0, 238)",
+          "borderRadius": "100px",
+          "padding": "16px 30px 16px 30px",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "fontFamily": "Outfit",
+          "fontStyle": "normal",
+          "textTransform": "none",
+          "text": "Book Maintenance"
+        },
+        {
+          "backgroundColor": "rgba(255, 255, 255, 0.08)",
+          "color": "rgb(0, 0, 238)",
+          "borderRadius": "100px",
+          "padding": "16px 30px 16px 30px",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "fontFamily": "Outfit",
+          "fontStyle": "normal",
+          "textTransform": "none",
+          "text": "Explore Our Services"
+        },
+        {
+          "backgroundColor": "rgb(255, 94, 20)",
+          "color": "rgb(0, 0, 0)",
+          "borderRadius": "100px",
+          "padding": "16px 30px 16px 30px",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "fontFamily": "Outfit",
+          "fontStyle": "normal",
+          "textTransform": "none",
+          "text": "Request an Appointment"
+        }
+      ],
+      "images": [
+        {
+          "displayWidth": 191,
+          "displayHeight": 51,
+          "objectFit": "contain"
+        },
+        {
+          "displayWidth": 1920,
+          "displayHeight": 692,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "100%",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "justifyContent": "flow-start",
+        "gap": "8px",
+        "childCount": 2
+      },
+      "contentAlignment": {
+        "container": "body > ",
+        "containerSize": {
+          "width": 1920,
+          "height": 100000
+        },
+        "offsets": {
+          "left": 360,
+          "top": 309,
+          "right": 856,
+          "bottom": 99557
+        },
+        "center": {
+          "x": 0.371,
+          "y": 0.004
+        },
+        "layout": {
+          "display": "block",
+          "direction": "row",
+          "justifyContent": "normal",
+          "alignItems": "normal",
+          "padding": "0px",
+          "gap": "normal"
+        },
+        "item": {
+          "alignSelf": "auto",
+          "margin": "0px",
+          "padding": "0px",
+          "position": "static"
+        }
+      }
+    },
+    {
+      "background": "rgb(23, 43, 69)",
+      "textColor": "rgba(255, 255, 255, 0.75)",
+      "headings": [],
+      "bodyStyle": {
+        "fontSize": "14px",
+        "color": "rgba(255, 255, 255, 0.75)",
+        "lineHeight": "16.8px",
+        "textAlign": "start"
+      },
+      "buttons": [],
+      "images": [
+        {
+          "displayWidth": 191,
+          "displayHeight": 51,
+          "objectFit": "contain"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "100%",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "justifyContent": "flow-start",
+        "gap": "8px",
+        "childCount": 2
+      }
+    },
+    {
+      "background": "rgb(15, 31, 53)",
+      "isBackgroundPhoto": true,
+      "textColor": "rgb(255, 255, 255)",
+      "headings": [
+        {
+          "tag": "h1",
+          "fontSize": "64px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(255, 255, 255)",
+          "text": "Reliable Car Care. Without the Guesswork.",
+          "textTransform": "none",
+          "letterSpacing": "-1.28px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "22px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(23, 43, 69)",
+          "text": "Tell Us About Your Vehicle",
+          "textTransform": "none",
+          "letterSpacing": "-0.22px",
+          "textAlign": "start"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "14px",
+        "color": "rgb(255, 255, 255)",
+        "lineHeight": "16.8px",
+        "textAlign": "start"
+      },
+      "buttons": [
+        {
+          "backgroundColor": "rgb(255, 94, 20)",
+          "color": "rgb(0, 0, 238)",
+          "borderRadius": "100px",
+          "padding": "16px 30px 16px 30px",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "fontFamily": "Outfit",
+          "fontStyle": "normal",
+          "textTransform": "none",
+          "text": "Book Maintenance"
+        },
+        {
+          "backgroundColor": "rgba(255, 255, 255, 0.08)",
+          "color": "rgb(0, 0, 238)",
+          "borderRadius": "100px",
+          "padding": "16px 30px 16px 30px",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "fontFamily": "Outfit",
+          "fontStyle": "normal",
+          "textTransform": "none",
+          "text": "Explore Our Services"
+        },
+        {
+          "backgroundColor": "rgb(255, 94, 20)",
+          "color": "rgb(0, 0, 0)",
+          "borderRadius": "100px",
+          "padding": "16px 30px 16px 30px",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "fontFamily": "Outfit",
+          "fontStyle": "normal",
+          "textTransform": "none",
+          "text": "Request an Appointment"
+        }
+      ],
+      "images": [
+        {
+          "displayWidth": 1920,
+          "displayHeight": 692,
+          "objectFit": "cover"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "100%",
+        "paddingBlock": "120px 120px",
+        "display": "flex",
+        "flexDirection": "column",
+        "alignItems": "flow-start",
+        "justifyContent": "flow-start",
+        "gap": "24px",
+        "childCount": 5
+      },
+      "pseudoElements": [
+        {
+          "host": "framer-3la4jd",
+          "type": "::after",
+          "width": "373.828px",
+          "height": "42px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "border": "1px solid rgba(255, 255, 255, 0.14)"
+        },
+        {
+          "host": "framer-gXWjK framer-1jkcixu framer-v-cbc011 framer-16hyjnd",
+          "type": "::after",
+          "width": "225.312px",
+          "height": "48px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "border": "1px solid rgba(255, 255, 255, 0.35)"
+        }
+      ],
+      "contentAlignment": {
+        "container": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "containerSize": {
+          "width": 1920,
+          "height": 692
+        },
+        "offsets": {
+          "left": 360,
+          "top": 188,
+          "right": 856,
+          "bottom": 370
+        },
+        "center": {
+          "x": 0.371,
+          "y": 0.368
+        },
+        "layout": {
+          "display": "flex",
+          "direction": "column",
+          "justifyContent": "flow-start",
+          "alignItems": "center",
+          "padding": "120px 40px",
+          "gap": "0px"
+        },
+        "item": {
+          "alignSelf": "auto",
+          "margin": "0px",
+          "padding": "0px",
+          "position": "static"
+        }
+      }
+    },
+    {
+      "background": "rgba(0, 0, 0, 0)",
+      "gradient": "linear-gradient(100deg, rgba(15, 31, 53, 0.97) 0%, rgba(15, 31, 53, 0.88) 48%, rgba(15, 31, 53, 0.55) 100%)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgba(0, 0, 0, 0)",
+      "gradient": "radial-gradient(45% 60% at 85% 100%, rgba(255, 94, 20, 0.28) 0%, rgba(15, 31, 53, 0) 100%)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgb(241, 242, 249)",
+      "textColor": "rgb(23, 43, 69)",
+      "headings": [
+        {
+          "tag": "h2",
+          "fontSize": "46px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(23, 43, 69)",
+          "text": "The Right Care for Every Mile",
+          "textTransform": "none",
+          "letterSpacing": "-0.92px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "22px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(23, 43, 69)",
+          "text": "Routine Servicing & Maintenance",
+          "textTransform": "none",
+          "letterSpacing": "-0.22px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "22px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(23, 43, 69)",
+          "text": "Brakes & Suspension",
+          "textTransform": "none",
+          "letterSpacing": "-0.22px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "22px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(23, 43, 69)",
+          "text": "Tires & Wheel Alignment",
+          "textTransform": "none",
+          "letterSpacing": "-0.22px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "22px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(23, 43, 69)",
+          "text": "Diagnostics & Electrical",
+          "textTransform": "none",
+          "letterSpacing": "-0.22px",
+          "textAlign": "start"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "18px",
+        "color": "rgb(90, 100, 117)",
+        "lineHeight": "28.8px",
+        "textAlign": "start"
+      },
+      "buttons": [
+        {
+          "backgroundColor": "rgb(23, 43, 69)",
+          "color": "rgb(0, 0, 238)",
+          "borderRadius": "100px",
+          "padding": "16px 30px 16px 30px",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "fontFamily": "Outfit",
+          "fontStyle": "normal",
+          "textTransform": "none",
+          "text": "View All Services"
+        }
+      ],
+      "images": [
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 384,
+          "displayHeight": 230,
+          "objectFit": "cover"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "100%",
+        "paddingBlock": "110px 110px",
+        "display": "flex",
+        "flexDirection": "row",
+        "flexWrap": "wrap",
+        "alignItems": "flow-end",
+        "justifyContent": "space-between",
+        "childCount": 2
+      },
+      "pseudoElements": [
+        {
+          "host": "framer-sCciE framer-lli2z framer-Z4H0J framer-1djat40 framer-v-1djat40 framer-1v",
+          "type": "::after",
+          "width": "384px",
+          "height": "441.375px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "border": "1px solid rgb(227, 230, 239)"
+        },
+        {
+          "host": "framer-sCciE framer-lli2z framer-Z4H0J framer-1djat40 framer-v-1djat40 framer-1v",
+          "type": "::after",
+          "width": "384px",
+          "height": "441.375px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "border": "1px solid rgb(227, 230, 239)"
+        }
+      ],
+      "contentAlignment": {
+        "container": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)",
+        "containerSize": {
+          "width": 1920,
+          "height": 1344
+        },
+        "offsets": {
+          "left": 360,
+          "top": 145,
+          "right": 840,
+          "bottom": 1148
+        },
+        "center": {
+          "x": 0.375,
+          "y": 0.127
+        },
+        "layout": {
+          "display": "flex",
+          "direction": "column",
+          "justifyContent": "flow-start",
+          "alignItems": "center",
+          "padding": "110px 40px",
+          "gap": "0px"
+        },
+        "item": {
+          "alignSelf": "auto",
+          "margin": "0px",
+          "padding": "0px",
+          "position": "static"
+        }
+      }
+    },
+    {
+      "background": "rgb(241, 242, 249)",
+      "textColor": "rgb(23, 43, 69)",
+      "headings": [
+        {
+          "tag": "h2",
+          "fontSize": "46px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(23, 43, 69)",
+          "text": "A Closer Look at Our Workshop",
+          "textTransform": "none",
+          "letterSpacing": "-0.92px",
+          "textAlign": "start"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "14px",
+        "color": "rgb(255, 94, 20)",
+        "lineHeight": "16.8px",
+        "textAlign": "start"
+      },
+      "buttons": [
+        {
+          "backgroundColor": "rgb(23, 43, 69)",
+          "color": "rgb(0, 0, 238)",
+          "borderRadius": "100px",
+          "padding": "16px 30px 16px 30px",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "fontFamily": "Outfit",
+          "fontStyle": "normal",
+          "textTransform": "none",
+          "text": "Call (912) 259-9952"
+        }
+      ],
+      "images": [
+        {
+          "displayWidth": 285,
+          "displayHeight": 360,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 285,
+          "displayHeight": 360,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 285,
+          "displayHeight": 360,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 285,
+          "displayHeight": 360,
+          "objectFit": "cover"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "100%",
+        "paddingBlock": "110px 110px",
+        "display": "flex",
+        "flexDirection": "row",
+        "flexWrap": "wrap",
+        "alignItems": "flow-end",
+        "justifyContent": "space-between",
+        "childCount": 2
+      },
+      "contentAlignment": {
+        "container": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6)",
+        "containerSize": {
+          "width": 1920,
+          "height": 826
+        },
+        "offsets": {
+          "left": 360,
+          "top": 145,
+          "right": 840,
+          "bottom": 630
+        },
+        "center": {
+          "x": 0.375,
+          "y": 0.206
+        },
+        "layout": {
+          "display": "flex",
+          "direction": "column",
+          "justifyContent": "flow-start",
+          "alignItems": "center",
+          "padding": "110px 40px",
+          "gap": "0px"
+        },
+        "item": {
+          "alignSelf": "auto",
+          "margin": "0px",
+          "padding": "0px",
+          "position": "static"
+        }
+      }
+    },
+    {
+      "background": "rgb(23, 43, 69)",
+      "textColor": "rgb(255, 255, 255)",
+      "headings": [
+        {
+          "tag": "h2",
+          "fontSize": "46px",
+          "fontWeight": "600",
+          "fontFamily": "Outfit",
+          "color": "rgb(255, 255, 255)",
+          "text": "Drivers Who Put Their Trust in Us",
+          "textTransform": "none",
+          "letterSpacing": "-0.92px",
+          "textAlign": "center"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "14px",
+        "color": "rgb(255, 94, 20)",
+        "lineHeight": "16.8px",
+        "textAlign": "start"
+      },
+      "buttons": [],
+      "images": [
+        {
+          "displayWidth": 56,
+          "displayHeight": 56,
+          "objectFit": "cover",
+          "borderRadius": "100px"
+        },
+        {
+          "displayWidth": 56,
+          "displayHeight": 56,
+          "objectFit": "cover",
+          "borderRadius": "100px"
+        },
+        {
+          "displayWidth": 56,
+          "displayHeight": 56,
+          "objectFit": "cover",
+          "borderRadius": "100px"
+        },
+        {
+          "displayWidth": 56,
+          "displayHeight": 56,
+          "objectFit": "cover",
+          "borderRadius": "100px"
+        },
+        {
+          "displayWidth": 56,
+          "displayHeight": 56,
+          "objectFit": "cover",
+          "borderRadius": "100px"
+        },
+        {
+          "displayWidth": 56,
+          "displayHeight": 56,
+          "objectFit": "cover",
+          "borderRadius": "100px"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "100%",
+        "paddingBlock": "110px 110px",
+        "display": "flex",
+        "flexDirection": "column",
+        "alignItems": "center",
+        "justifyContent": "flow-start",
+        "gap": "18px",
+        "childCount": 3
+      },
+      "pseudoElements": [
+        {
+          "host": "framer-1x6mz2f",
+          "type": "::after",
+          "width": "285px",
+          "height": "80px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "border": "1px solid rgb(227, 230, 239)"
+        },
+        {
+          "host": "framer-1bidwgd",
+          "type": "::after",
+          "width": "56px",
+          "height": "56px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "border": "2px solid rgb(255, 94, 20)"
+        }
+      ],
+      "contentAlignment": {
+        "container": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7)",
+        "containerSize": {
+          "width": 1920,
+          "height": 1114
+        },
+        "offsets": {
+          "left": 580,
+          "top": 145,
+          "right": 580,
+          "bottom": 919
+        },
+        "center": {
+          "x": 0.5,
+          "y": 0.153
+        },
+        "layout": {
+          "display": "flex",
+          "direction": "column",
+          "justifyContent": "flow-start",
+          "alignItems": "center",
+          "padding": "110px 40px",
+          "gap": "0px"
+        },
+        "item": {
+          "alignSelf": "auto",
+          "margin": "0px",
+          "padding": "0px",
+          "position": "static"
+        }
+      }
+    },
+    {
+      "background": "rgba(0, 0, 0, 0)",
+      "gradient": "radial-gradient(50% 60% at 50% 0px, rgba(255, 94, 20, 0.16) 0%, rgba(23, 43, 69, 0) 100%)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgb(23, 43, 69)",
+      "textColor": "rgb(255, 255, 255)",
+      "headings": [],
+      "bodyStyle": {
+        "fontSize": "28px",
+        "color": "rgb(255, 255, 255)",
+        "lineHeight": "33.6px",
+        "textAlign": "start"
+      },
+      "buttons": [
+        {
+          "backgroundColor": "rgb(255, 94, 20)",
+          "color": "rgb(0, 0, 0)",
+          "borderRadius": "100px",
+          "padding": "16px 30px 16px 30px",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "fontFamily": "Outfit",
+          "fontStyle": "normal",
+          "textTransform": "none",
+          "text": "Subscribe"
+        }
+      ],
+      "links": [
+        {
+          "text": "MAVERICKS CAR CARE",
+          "color": "rgb(255, 255, 255)",
+          "fontWeight": "700"
+        },
+        {
+          "text": "+1 (912) 259-9952",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontWeight": "400"
+        },
+        {
+          "text": "Home",
+          "color": "rgb(255, 255, 255)",
+          "fontWeight": "400"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "100%",
+        "paddingBlock": "88px 32px",
+        "display": "flex",
+        "flexDirection": "row",
+        "flexWrap": "wrap",
+        "alignItems": "center",
+        "justifyContent": "flow-start",
+        "gap": "32px 48px",
+        "childCount": 2
+      },
+      "pseudoElements": [
+        {
+          "host": "framer-11wr2bi",
+          "type": "::after",
+          "width": "1200px",
+          "height": "190px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "border": "1px solid rgba(255, 255, 255, 0.1)"
+        },
+        {
+          "host": "framer-lkq14p",
+          "type": "::after",
+          "width": "540px",
+          "height": "64px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "border": "1px solid rgba(255, 255, 255, 0.14)"
+        }
+      ]
+    }
+  ],
+  "globalTypography": {
+    "headingFont": "Outfit",
+    "bodyFont": "Outfit",
+    "scale": {
+      "h1": {
+        "fontSize": "64px",
+        "fontWeight": "600",
+        "lineHeight": "67.2px",
+        "fontFamily": "Outfit",
+        "fontStyle": "normal",
+        "textTransform": "none"
+      },
+      "h3": {
+        "fontSize": "22px",
+        "fontWeight": "600",
+        "lineHeight": "28.6px",
+        "fontFamily": "Outfit",
+        "fontStyle": "normal",
+        "textTransform": "none"
+      },
+      "h2": {
+        "fontSize": "46px",
+        "fontWeight": "600",
+        "lineHeight": "50.6px",
+        "fontFamily": "Outfit",
+        "fontStyle": "normal",
+        "textTransform": "none"
+      },
+      "body": {
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "16px",
+        "fontFamily": "Outfit"
+      }
+    },
+    "paragraphMargin": "0px 0px"
+  },
+  "navigation": {
+    "isFullWidth": true,
+    "width": "1920px",
+    "backgroundColor": "rgb(15, 31, 53)",
+    "position": "sticky",
+    "logo": {
+      "width": "191px",
+      "height": "51px",
+      "widthEvidence": "100%",
+      "position": "inside-nav",
+      "hasBadge": false,
+      "src": "https://framerusercontent.com/images/jApi9sJlf7nuS0FT2ALTyD7zvkU.svg?width=1871&height=734"
+    },
+    "hasLogo": true,
+    "links": [
+      {
+        "text": "Home",
+        "fontSize": "16px",
+        "fontFamily": "Outfit",
+        "fontWeight": "500",
+        "fontStyle": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 94, 20)"
+      },
+      {
+        "text": "Services",
+        "fontSize": "16px",
+        "fontFamily": "Outfit",
+        "fontWeight": "500",
+        "fontStyle": "normal",
+        "textTransform": "none",
+        "color": "rgba(255, 255, 255, 0.8)"
+      },
+      {
+        "text": "About Us",
+        "fontSize": "16px",
+        "fontFamily": "Outfit",
+        "fontWeight": "500",
+        "fontStyle": "normal",
+        "textTransform": "none",
+        "color": "rgba(255, 255, 255, 0.8)"
+      },
+      {
+        "text": "Contact",
+        "fontSize": "16px",
+        "fontFamily": "Outfit",
+        "fontWeight": "500",
+        "fontStyle": "normal",
+        "textTransform": "none",
+        "color": "rgba(255, 255, 255, 0.8)"
+      },
+      {
+        "text": "maverickscarcaredesk@gmail.com",
+        "fontSize": "14px",
+        "fontFamily": "Outfit",
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "textTransform": "none",
+        "color": "rgba(255, 255, 255, 0.8)"
+      },
+      {
+        "text": "+1 (912) 259-9952",
+        "fontSize": "15px",
+        "fontFamily": "Outfit",
+        "fontWeight": "500",
+        "fontStyle": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 238)",
+        "hasIcon": true,
+        "isButton": true,
+        "buttonStyle": {}
+      },
+      {
+        "text": "Book Maintenance",
+        "fontSize": "16px",
+        "fontFamily": "Outfit",
+        "fontWeight": "500",
+        "fontStyle": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 238)",
+        "isButton": true,
+        "buttonStyle": {
+          "backgroundColor": "rgb(255, 94, 20)",
+          "borderRadius": "100px"
+        }
+      }
+    ],
+    "linkLayout": {
+      "paddingX": "0px 0px",
+      "pitchPx": 97,
+      "distribution": "right",
+      "verticalAlign": "middle",
+      "containerAlignment": {
+        "container": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "containerSize": {
+          "width": 1200,
+          "height": 84
+        },
+        "offsets": {
+          "left": 330,
+          "top": 31,
+          "right": 827,
+          "bottom": 33
+        },
+        "center": {
+          "x": 0.293,
+          "y": 0.493
+        },
+        "layout": {
+          "display": "flex",
+          "direction": "row",
+          "justifyContent": "space-between",
+          "alignItems": "center",
+          "padding": "0px",
+          "gap": "normal"
+        },
+        "item": {
+          "alignSelf": "auto",
+          "margin": "0px",
+          "padding": "0px",
+          "position": "static"
+        }
+      }
+    }
+  },
+  "sliders": [],
+  "buttons": [
+    {
+      "backgroundColor": "rgb(255, 94, 20)",
+      "color": "rgb(0, 0, 238)",
+      "borderRadius": "100px",
+      "padding": "16px 30px 16px 30px",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "fontFamily": "Outfit",
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "text": "Book Maintenance"
+    },
+    {
+      "backgroundColor": "rgba(255, 255, 255, 0.08)",
+      "color": "rgb(0, 0, 238)",
+      "borderRadius": "100px",
+      "padding": "16px 30px 16px 30px",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "fontFamily": "Outfit",
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "text": "Explore Our Services"
+    },
+    {
+      "backgroundColor": "rgb(255, 94, 20)",
+      "color": "rgb(0, 0, 0)",
+      "borderRadius": "100px",
+      "padding": "16px 30px 16px 30px",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "fontFamily": "Outfit",
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "text": "Request an Appointment"
+    },
+    {
+      "backgroundColor": "rgb(23, 43, 69)",
+      "color": "rgb(0, 0, 238)",
+      "borderRadius": "100px",
+      "padding": "16px 30px 16px 30px",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "fontFamily": "Outfit",
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "text": "View All Services"
+    }
+  ],
+  "videos": [],
+  "footer": {
+    "background": "rgb(23, 43, 69)",
+    "textColor": "rgb(0, 0, 0)",
+    "columns": 2,
+    "justifyContent": "flow-start",
+    "alignItems": "center",
+    "textAlign": "start"
+  },
+  "socialLinks": null,
+  "hoverStyles": {
+    "a.framer-text, span.framer-text[data-nested-link]": {
+      "backgroundColor": "var(--framer-link-hover-text-background-color,var(--framer-link-text-background-color,var(--framer-text-background-color,initial)))",
+      "color": "var(--framer-link-hover-text-color,var(--framer-link-text-color,var(--framer-blockquote-text-color,var(--framer-text-color,#000))))"
+    },
+    "code.framer-text a.framer-text, code.framer-text span.framer-text[data-nested-link]": {
+      "color": "var(--framer-link-hover-text-color,var(--framer-link-text-color,var(--framer-blockquote-text-color,var(--framer-code-text-color,var(--framer-text-color,#000)))))"
+    },
+    "a.framer-text:where(:not(.framer-image))[data-framer-page-link-current], a.framer-text[data-framer-page-link-current] span.framer-text:not([data-text-fill]), span.framer-text[data-framer-page-link-current], span.framer-text[data-framer-page-link-current] span.framer-text:not([data-text-fill])": {
+      "color": "inherit"
+    },
+    "a.framer-text[data-framer-page-link-current], span.framer-text[data-framer-page-link-current]": {
+      "backgroundColor": "var(--framer-link-hover-text-background-color,var(--framer-link-current-text-background-color,var(--framer-link-text-background-color,initial)))",
+      "color": "var(--framer-link-hover-text-color,var(--framer-link-current-text-color,var(--framer-link-text-color,var(--framer-text-color,#000))))"
+    },
+    "code.framer-text a.framer-text[data-framer-page-link-current], code.framer-text span.framer-text[data-framer-page-link-current]": {
+      "color": "var(--framer-link-hover-text-color,var(--framer-link-current-text-color,var(--framer-link-text-color,var(--framer-code-text-color,var(--framer-text-color,#000)))))"
+    },
+    "[data-framer-component-type=\"DeprecatedRichText\"] a, [data-framer-component-type=\"DeprecatedRichText\"] a span:not([data-text-fill])": {
+      "color": "var(--framer-link-hover-text-color,var(--framer-link-text-color,var(--framer-text-color,#000)))"
+    },
+    "[data-framer-component-type=\"DeprecatedRichText\"] a[data-framer-page-link-current], [data-framer-component-type=\"DeprecatedRichText\"] a[data-framer-page-link-current] span:not([data-text-fill]):not([data-nested-link])": {
+      "color": "var(--framer-link-hover-text-color,var(--framer-link-current-text-color,var(--framer-link-text-color,var(--framer-text-color,#000))))"
+    },
+    ".framer-form-text-input-clear, .framer-form-text-input-clear:focus-visible": {
+      "color": "var(--framer-input-font-color)"
+    }
+  },
+  "cssVariables": {},
+  "externalFonts": [
+    "font-face: Inter",
+    "font-face: Inter",
+    "font-face: Inter",
+    "font-face: Inter",
+    "font-face: Inter",
+    "font-face: Inter",
+    "font-face: Inter",
+    "font-face: Inter",
+    "font-face: Inter",
+    "font-face: Inter"
+  ],
+  "portSectionStyles": [
+    {
+      "index": 0,
+      "heading": "Site header / navigation (port into Navigation.astro)",
+      "background": "rgb(23, 43, 69)",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "framer-1llx90i",
+          "text": "Mon–Fri 8:00 AM–5:30 PM - Sat/Sun Closedmaverickscarcaredesk@gmail.com3101 Old R",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(15, 31, 53)",
+          "fontSize": "12px",
+          "ownText": false,
+          "fontFamily": "sans-serif"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)",
+          "width": 16,
+          "height": 16,
+          "viewBox": "0 0 24 24",
+          "fontSize": "12px"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Mon–Fri 8:00 AM–5:30 PM - Sat/Sun Closed",
+          "color": "rgba(255, 255, 255, 0.75)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "16.8px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "maverickscarcaredesk@gmail.com",
+          "color": "rgba(255, 255, 255, 0.75)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "16.8px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "maverickscarcaredesk@gmail.com",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "16.8px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "3101 Old Register Rd Statesboro, GA",
+          "color": "rgba(255, 255, 255, 0.75)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "16.8px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-15fws5o",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "12px"
+        },
+        {
+          "tag": "img",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "12px"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Home",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": false,
+          "leading": "19.2px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "Home",
+          "color": "rgb(255, 94, 20)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": false,
+          "leading": "19.2px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Home",
+          "color": "rgb(255, 94, 20)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": true,
+          "leading": "19.2px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Services",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": false,
+          "leading": "19.2px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "Services",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": false,
+          "leading": "19.2px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Services",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": true,
+          "leading": "19.2px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "About Us",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": false,
+          "leading": "19.2px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "About Us",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": false,
+          "leading": "19.2px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "About Us",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": true,
+          "leading": "19.2px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Contact",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": false,
+          "leading": "19.2px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "Contact",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": true,
+          "leading": "19.2px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-1rcnwbo",
+          "text": "+1 (912) 259-9952",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "12px",
+          "ownText": false,
+          "fontFamily": "sans-serif",
+          "textTransform": "none"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(0, 0, 238)",
+          "fill": "rgb(0, 0, 0)",
+          "width": 18,
+          "height": 18,
+          "viewBox": "0 0 24 24",
+          "fontSize": "12px"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "+1 (912) 259-9952",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "ownText": true,
+          "leading": "18px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-gXWjK",
+          "text": "Book Maintenance",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgb(255, 94, 20)",
+          "borderRadius": "100px",
+          "fontSize": "12px",
+          "ownText": false,
+          "fontFamily": "sans-serif",
+          "textTransform": "none"
+        },
+        {
+          "tag": "div",
+          "cls": "framer-96mipf",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(255, 255, 255, 0.9)",
+          "borderRadius": "100px",
+          "fontSize": "12px"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Book Maintenance",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": false,
+          "leading": "16px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Book Maintenance",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": true,
+          "leading": "16px",
+          "fontFamily": "Outfit"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "heading": "Site footer (port into Footer.astro)",
+      "background": "rgb(23, 43, 69)",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "framer-11wr2bi",
+          "text": "Get Workshop UpdatesOccasional vehicle-care tips and updates from Mavericks.Subs",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.05)",
+          "borderRadius": "24px",
+          "fontSize": "12px",
+          "ownText": false,
+          "fontFamily": "sans-serif"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Get Workshop Updates",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "28px",
+          "fontWeight": "600",
+          "ownText": false,
+          "leading": "33.6px",
+          "tracking": "-0.28px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Get Workshop Updates",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "28px",
+          "fontWeight": "600",
+          "ownText": true,
+          "leading": "33.6px",
+          "tracking": "-0.28px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Occasional vehicle-care tips and updates from Mavericks.",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "25.6px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "form",
+          "cls": "framer-lkq14p",
+          "text": "Subscribe(function Ki(e,t){let n=document.currentScript?.parentElement;n&&n.addE",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.08)",
+          "borderRadius": "100px",
+          "fontSize": "12px",
+          "ownText": false,
+          "fontFamily": "sans-serif"
+        },
+        {
+          "tag": "button",
+          "cls": "framer-bJpzy",
+          "text": "Subscribe",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 94, 20)",
+          "borderRadius": "100px",
+          "fontSize": "12px",
+          "ownText": false,
+          "fontFamily": "sans-serif",
+          "textTransform": "none"
+        },
+        {
+          "tag": "div",
+          "cls": "framer-16g73vu",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.9)",
+          "borderRadius": "100px",
+          "fontSize": "12px"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Subscribe",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": false,
+          "leading": "16px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Subscribe",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "ownText": true,
+          "leading": "16px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "input",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "2px inset rgb(118, 118, 118)",
+          "fontSize": "12px"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "By subscribing, you agree to receive emails from Mavericks. You can unsubscribe ",
+          "color": "rgba(255, 255, 255, 0.55)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-1cfdpye",
+          "text": "MAVERICKS CAR CARE",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "12px",
+          "ownText": false,
+          "fontFamily": "sans-serif",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "MAVERICKS CAR CARE",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "ownText": true,
+          "leading": "20px",
+          "tracking": "1.2px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Maverick's provides practical vehicle maintenance and repair support with clear ",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "25.6px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Contact",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "18px",
+          "fontWeight": "600",
+          "ownText": false,
+          "leading": "23.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Contact",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "18px",
+          "fontWeight": "600",
+          "ownText": true,
+          "leading": "23.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)",
+          "width": 20,
+          "height": 20,
+          "viewBox": "0 0 24 24",
+          "fontSize": "12px"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "3101 Old Register Rd, Statesboro, GA 30458, USA",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "24px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "+1 (912) 259-9952",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "+1 (912) 259-9952",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "+1 (912) 259-9952",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "maverickscarcaredesk@gmail.com",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "maverickscarcaredesk@gmail.com",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "22.4px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Quick Links",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "18px",
+          "fontWeight": "600",
+          "ownText": false,
+          "leading": "23.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Quick Links",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "18px",
+          "fontWeight": "600",
+          "ownText": true,
+          "leading": "23.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Home",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "Home",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Home",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Services",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "Services",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Services",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "About Us",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "About Us",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "About Us",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "Contact",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Contact",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Privacy Policy",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "Privacy Policy",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Privacy Policy",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Terms & Conditions",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "a",
+          "cls": "framer-text",
+          "text": "Terms & Conditions",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "22.4px",
+          "fontFamily": "Outfit",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Terms & Conditions",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "22.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Opening Hours",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "18px",
+          "fontWeight": "600",
+          "ownText": false,
+          "leading": "23.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Opening Hours",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "18px",
+          "fontWeight": "600",
+          "ownText": true,
+          "leading": "23.4px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Mon–Fri",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "15px",
+          "ownText": false,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Mon–Fri",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "15px",
+          "ownText": true,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "8:00 AM–5:30 PM",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "ownText": false,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "8:00 AM–5:30 PM",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "ownText": true,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Saturday",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "15px",
+          "ownText": false,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Saturday",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "15px",
+          "ownText": true,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Closed",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "ownText": false,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Closed",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "ownText": true,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "Sunday",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "15px",
+          "ownText": false,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "span",
+          "cls": "framer-text",
+          "text": "Sunday",
+          "color": "rgba(255, 255, 255, 0.72)",
+          "fontSize": "15px",
+          "ownText": true,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        },
+        {
+          "tag": "p",
+          "cls": "framer-text",
+          "text": "© 2026 Maverick's Car Care. All rights reserved.",
+          "color": "rgba(255, 255, 255, 0.6)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "fontFamily": "Outfit"
+        }
+      ]
+    }
+  ],
+  "imageTreatments": [],
+  "renderedSurfaces": [
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/veMHJOwfIB8Ws2uCgUaVYeXmsY8.jpg?width=1600&height=900",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/JYMu3kRfBTvSkxd4WwPTjQUn5k.jpg?width=1563&height=1172",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/MnGR0iMS0ILe9bimxvUmgLYGo.jpg?width=634&height=582",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/Yz5yrPxeqA48XaSS7KMa6SmAWo.jpg?width=1600&height=1067",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > a:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/F1qxt3KvULOYgLA6ATWtF1JrDSs.jpg?width=1600&height=1067",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > a:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/ZYPcQAfUQqxmaYpLDuxPEAc42UU.jpg?width=1131&height=751",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > a:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/t1ruAX8TtDzsTS16yxKB3KC3U.jpg?scale-down-to=2048&width=2082&height=1172",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/D13sZxEgPHm5CIpJOZzvcGpAdIA.jpg?width=1563&height=1172",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/uTl4S59zcTMtqmMn3IgYMKjBNQU.jpg?width=1374&height=1031",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/C8oa24iBJASmwjCgsmU36iXML4.jpg?width=1600&height=1067",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/XqF1TMp1uU8LJVMVCqmxMBBfgU.jpg?width=1600&height=1065",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"main\"] > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(9) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://framerusercontent.com/images/4IDdUIupCfJpW9Ftsx5NyPKTM.jpg?width=1600&height=1200",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0% 0%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    }
+  ],
+  "floatingOverlays": [],
+  "positionedOverlays": [],
+  "captureViewport": 1920,
+  "hiddenImages": [],
+  "imageSrcsets": [
+    {
+      "src": "https://framerusercontent.com/images/jApi9sJlf7nuS0FT2ALTyD7zvkU.svg?scale-down-to=512&width=1871&height=734",
+      "srcset": "https://framerusercontent.com/images/jApi9sJlf7nuS0FT2ALTyD7zvkU.svg?scale-down-to=512&width=1871&height=734 512w,https://framerusercontent.com/images/jApi9sJlf7nuS0FT2ALTyD7zvkU.svg?scale-down-to=1024&width=1871&height=734 1024w,https://framerusercontent.com/images/jApi9sJlf7nuS0FT2ALTyD7zvkU.svg?width=1871&height=734 1871w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/veMHJOwfIB8Ws2uCgUaVYeXmsY8.jpg?width=1600&height=900",
+      "srcset": "https://framerusercontent.com/images/veMHJOwfIB8Ws2uCgUaVYeXmsY8.jpg?scale-down-to=512&width=1600&height=900 512w,https://framerusercontent.com/images/veMHJOwfIB8Ws2uCgUaVYeXmsY8.jpg?scale-down-to=1024&width=1600&height=900 1024w,https://framerusercontent.com/images/veMHJOwfIB8Ws2uCgUaVYeXmsY8.jpg?width=1600&height=900 1600w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/JYMu3kRfBTvSkxd4WwPTjQUn5k.jpg?width=1563&height=1172",
+      "srcset": "https://framerusercontent.com/images/JYMu3kRfBTvSkxd4WwPTjQUn5k.jpg?scale-down-to=512&width=1563&height=1172 512w,https://framerusercontent.com/images/JYMu3kRfBTvSkxd4WwPTjQUn5k.jpg?scale-down-to=1024&width=1563&height=1172 1024w,https://framerusercontent.com/images/JYMu3kRfBTvSkxd4WwPTjQUn5k.jpg?width=1563&height=1172 1563w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/MnGR0iMS0ILe9bimxvUmgLYGo.jpg?width=634&height=582",
+      "srcset": "https://framerusercontent.com/images/MnGR0iMS0ILe9bimxvUmgLYGo.jpg?scale-down-to=512&width=634&height=582 512w,https://framerusercontent.com/images/MnGR0iMS0ILe9bimxvUmgLYGo.jpg?width=634&height=582 634w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/Yz5yrPxeqA48XaSS7KMa6SmAWo.jpg?width=1600&height=1067",
+      "srcset": "https://framerusercontent.com/images/Yz5yrPxeqA48XaSS7KMa6SmAWo.jpg?scale-down-to=512&width=1600&height=1067 512w,https://framerusercontent.com/images/Yz5yrPxeqA48XaSS7KMa6SmAWo.jpg?scale-down-to=1024&width=1600&height=1067 1024w,https://framerusercontent.com/images/Yz5yrPxeqA48XaSS7KMa6SmAWo.jpg?width=1600&height=1067 1600w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/F1qxt3KvULOYgLA6ATWtF1JrDSs.jpg?width=1600&height=1067",
+      "srcset": "https://framerusercontent.com/images/F1qxt3KvULOYgLA6ATWtF1JrDSs.jpg?scale-down-to=512&width=1600&height=1067 512w,https://framerusercontent.com/images/F1qxt3KvULOYgLA6ATWtF1JrDSs.jpg?scale-down-to=1024&width=1600&height=1067 1024w,https://framerusercontent.com/images/F1qxt3KvULOYgLA6ATWtF1JrDSs.jpg?width=1600&height=1067 1600w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/ZYPcQAfUQqxmaYpLDuxPEAc42UU.jpg?width=1131&height=751",
+      "srcset": "https://framerusercontent.com/images/ZYPcQAfUQqxmaYpLDuxPEAc42UU.jpg?scale-down-to=512&width=1131&height=751 512w,https://framerusercontent.com/images/ZYPcQAfUQqxmaYpLDuxPEAc42UU.jpg?scale-down-to=1024&width=1131&height=751 1024w,https://framerusercontent.com/images/ZYPcQAfUQqxmaYpLDuxPEAc42UU.jpg?width=1131&height=751 1131w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/t1ruAX8TtDzsTS16yxKB3KC3U.jpg?scale-down-to=2048&width=2082&height=1172",
+      "srcset": "https://framerusercontent.com/images/t1ruAX8TtDzsTS16yxKB3KC3U.jpg?scale-down-to=512&width=2082&height=1172 512w,https://framerusercontent.com/images/t1ruAX8TtDzsTS16yxKB3KC3U.jpg?scale-down-to=1024&width=2082&height=1172 1024w,https://framerusercontent.com/images/t1ruAX8TtDzsTS16yxKB3KC3U.jpg?scale-down-to=2048&width=2082&height=1172 2048w,https://framerusercontent.com/images/t1ruAX8TtDzsTS16yxKB3KC3U.jpg?width=2082&height=1172 2082w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/D13sZxEgPHm5CIpJOZzvcGpAdIA.jpg?width=1563&height=1172",
+      "srcset": "https://framerusercontent.com/images/D13sZxEgPHm5CIpJOZzvcGpAdIA.jpg?scale-down-to=512&width=1563&height=1172 512w,https://framerusercontent.com/images/D13sZxEgPHm5CIpJOZzvcGpAdIA.jpg?scale-down-to=1024&width=1563&height=1172 1024w,https://framerusercontent.com/images/D13sZxEgPHm5CIpJOZzvcGpAdIA.jpg?width=1563&height=1172 1563w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/uTl4S59zcTMtqmMn3IgYMKjBNQU.jpg?width=1374&height=1031",
+      "srcset": "https://framerusercontent.com/images/uTl4S59zcTMtqmMn3IgYMKjBNQU.jpg?scale-down-to=512&width=1374&height=1031 512w,https://framerusercontent.com/images/uTl4S59zcTMtqmMn3IgYMKjBNQU.jpg?scale-down-to=1024&width=1374&height=1031 1024w,https://framerusercontent.com/images/uTl4S59zcTMtqmMn3IgYMKjBNQU.jpg?width=1374&height=1031 1374w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/C8oa24iBJASmwjCgsmU36iXML4.jpg?width=1600&height=1067",
+      "srcset": "https://framerusercontent.com/images/C8oa24iBJASmwjCgsmU36iXML4.jpg?scale-down-to=512&width=1600&height=1067 512w,https://framerusercontent.com/images/C8oa24iBJASmwjCgsmU36iXML4.jpg?scale-down-to=1024&width=1600&height=1067 1024w,https://framerusercontent.com/images/C8oa24iBJASmwjCgsmU36iXML4.jpg?width=1600&height=1067 1600w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/XqF1TMp1uU8LJVMVCqmxMBBfgU.jpg?width=1600&height=1065",
+      "srcset": "https://framerusercontent.com/images/XqF1TMp1uU8LJVMVCqmxMBBfgU.jpg?scale-down-to=512&width=1600&height=1065 512w,https://framerusercontent.com/images/XqF1TMp1uU8LJVMVCqmxMBBfgU.jpg?scale-down-to=1024&width=1600&height=1065 1024w,https://framerusercontent.com/images/XqF1TMp1uU8LJVMVCqmxMBBfgU.jpg?width=1600&height=1065 1600w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/t1ruAX8TtDzsTS16yxKB3KC3U.jpg?scale-down-to=2048&width=2082&height=1172",
+      "srcset": "https://framerusercontent.com/images/t1ruAX8TtDzsTS16yxKB3KC3U.jpg?scale-down-to=512&width=2082&height=1172 512w,https://framerusercontent.com/images/t1ruAX8TtDzsTS16yxKB3KC3U.jpg?scale-down-to=1024&width=2082&height=1172 1024w,https://framerusercontent.com/images/t1ruAX8TtDzsTS16yxKB3KC3U.jpg?scale-down-to=2048&width=2082&height=1172 2048w,https://framerusercontent.com/images/t1ruAX8TtDzsTS16yxKB3KC3U.jpg?width=2082&height=1172 2082w"
+    },
+    {
+      "src": "https://framerusercontent.com/images/4IDdUIupCfJpW9Ftsx5NyPKTM.jpg?width=1600&height=1200",
+      "srcset": "https://framerusercontent.com/images/4IDdUIupCfJpW9Ftsx5NyPKTM.jpg?scale-down-to=512&width=1600&height=1200 512w,https://framerusercontent.com/images/4IDdUIupCfJpW9Ftsx5NyPKTM.jpg?scale-down-to=1024&width=1600&height=1200 1024w,https://framerusercontent.com/images/4IDdUIupCfJpW9Ftsx5NyPKTM.jpg?width=1600&height=1200 1600w"
+    }
+  ],
+  "elementorStylesheets": []
+}

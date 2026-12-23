@@ -1,0 +1,69 @@
+---
+// Feature strip (four benefit cards) and the services overview grid
+const features = [
+  { title: 'Straightforward Advice', text: 'Understand what your vehicle needs before work begins.', icon: '<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/>' },
+  { title: 'Quality-Focused Work', text: 'Careful checks and attention to detail at every visit.', icon: '<path d="M12 3l2.2 1.8 2.8-.2.8 2.7 2.3 1.6-1 2.6 1 2.6-2.3 1.6-.8 2.7-2.8-.2L12 21l-2.2-1.8-2.8.2-.8-2.7-2.3-1.6 1-2.6-1-2.6 2.3-1.6.8-2.7 2.8.2z"/><path d="m9 12 2 2 4-4"/>' },
+  { title: 'Service for Everyday Drivers', text: 'Practical support for cars, commuters, and family vehicles.', icon: '<path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"/><circle cx="6.5" cy="16.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/>' },
+  { title: 'Convenient Booking', text: 'Request a time that works for your schedule.', icon: '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/>' },
+];
+
+const services = [
+  { title: 'Routine Servicing & Maintenance', text: 'Oil changes, tire rotations, trip checks, and pre-purchase inspections.', href: '/services/routine-servicing-maintenance', image: 'https://pagesmith-cdn.com/dfa35066/images/JYMu3kRfBTvSkxd4WwPTjQUn5k-622693-512.webp' },
+  { title: 'Brakes & Suspension', text: 'Brake inspections, pad and rotor service, and suspension repair.', href: '/services/brakes-suspension', image: 'https://pagesmith-cdn.com/dfa35066/images/MnGR0iMS0ILe9bimxvUmgLYGo-93296d-512.webp' },
+  { title: 'Tires & Wheel Alignment', text: 'Free PSI checks, balancing, local tire ordering, and stock-wheelbase alignments.', href: '/services/tires-wheel-alignment', image: 'https://pagesmith-cdn.com/dfa35066/images/Yz5yrPxeqA48XaSS7KMa6SmAWo-d97ba2-512.webp' },
+  { title: 'Diagnostics & Electrical', text: 'Check-engine lights, warning indicators, battery testing, and electrical checks.', href: '/services/diagnostics-electrical', image: 'https://pagesmith-cdn.com/dfa35066/images/F1qxt3KvULOYgLA6ATWtF1JrDSs-d3bd43-512.webp' },
+  { title: 'Air Conditioning & Cooling', text: 'A/C recharges, HVAC repairs, and cooling-system checks for overheating.', href: '/services/air-conditioning-cooling', image: 'https://pagesmith-cdn.com/dfa35066/images/ZYPcQAfUQqxmaYpLDuxPEAc42UU-04f3d9-512.webp' },
+  { title: 'Engine & Transmission', text: 'Engine and transmission replacement (not rebuilds), tune-ups, gaskets, and drivability repairs.', href: '/services/engine-transmission', image: 'https://pagesmith-cdn.com/dfa35066/images/t1ruAX8TtDzsTS16yxKB3KC3U-a22d02-1536.webp' },
+];
+---
+
+<section class="bg-white py-20 md:py-24" data-ps="src/components/home/Features.astro:kuvh9p">
+  <div class="mx-auto grid max-w-[1200px] grid-cols-1 gap-5 px-5 md:grid-cols-2 xl:grid-cols-4" data-ps="src/components/home/Features.astro:e0j4ys">
+    {features.map((f, __psIdx) => (
+      <div class="rounded-[20px] border border-border bg-white p-7" data-ps={`src/components/home/Features.astro:e0j4yr-${__psIdx}`}>
+        <div class="grid h-14 w-14 place-items-center rounded-[16px] bg-surface" data-ps={`src/components/home/Features.astro:e0j4yq-${__psIdx}`}>
+          <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={f.icon} />
+        </div>
+        <h3 class="mt-6 text-[22px] font-semibold leading-[28.6px] text-foreground" data-ps={`src/components/home/Features.astro:u0m93z-${__psIdx}`}>{f.title}</h3>
+        <p class="mt-2 text-[16px] leading-[25.6px] text-muted-foreground" data-ps={`src/components/home/Features.astro:13ykri-${__psIdx}`}>{f.text}</p>
+      </div>
+    ))}
+  </div>
+</section>
+
+<section class="bg-surface py-20 md:py-24" data-ps="src/components/home/Features.astro:kuvh9o">
+  <div class="mx-auto max-w-[1200px] px-5" data-ps="src/components/home/Features.astro:e0j4yp">
+    <div class="flex flex-col gap-8 md:flex-row md:items-end md:justify-between" data-ps="src/components/home/Features.astro:e0j4yo">
+      <div class="max-w-[640px]" data-ps="src/components/home/Features.astro:e0j4yn">
+        <div class="flex items-center gap-3" data-ps="src/components/home/Features.astro:e0j4ym">
+          <span class="h-[2px] w-6 rounded-full bg-primary" data-ps="src/components/home/Features.astro:ggy8rl"></span>
+          <span class="text-[14px] font-medium text-primary" data-ps="src/components/home/Features.astro:ggy8rm">What we do</span>
+        </div>
+        <h2 class="mt-4 text-[36px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px] md:leading-[50.6px] md:tracking-[-0.92px]" data-ps="src/components/home/Features.astro:qc2vnj">The Right Care for Every Mile</h2>
+        <p class="mt-4 text-[18px] leading-[28.8px] text-muted-foreground" data-ps="src/components/home/Features.astro:13ykrh">Whether it is time for routine maintenance or your car needs a closer look, our team can help you understand the issue and choose the next step.</p>
+      </div>
+      <a href="/services" class="inline-flex h-[48px] shrink-0 items-center gap-[10px] self-start rounded-full bg-secondary px-[30px] text-[16px] font-medium text-secondary-foreground no-underline shadow-[0_10px_24px_-10px_rgba(23,43,69,0.6)] transition-colors hover:bg-secondary-hover md:self-auto" data-ps="src/components/home/Features.astro:5zzbxj">
+        <span class="h-2 w-2 rounded-full bg-primary" data-ps="src/components/home/Features.astro:ggy8rn"></span>
+        <span data-ps="src/components/home/Features.astro:ggy8ro">View All Services</span>
+      </a>
+    </div>
+
+    <div class="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3" data-ps="src/components/home/Features.astro:e0j4yl">
+      {services.map((s, __psIdx) => (
+        <a href={s.href} class="group flex flex-col overflow-hidden rounded-[20px] border border-border bg-white no-underline transition-shadow hover:shadow-[0_12px_30px_rgba(23,43,69,0.08)]" data-ps={`src/components/home/Features.astro:5zzbxk-${__psIdx}`}>
+          <div class="aspect-[7/4] overflow-hidden" data-ps={`src/components/home/Features.astro:e0j4yk-${__psIdx}`}>
+            <img src={s.image} alt={s.title} width="1600" height="1067" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" data-ps={`src/components/home/Features.astro:as229e-${__psIdx}`} />
+          </div>
+          <div class="flex flex-1 flex-col p-6" data-ps={`src/components/home/Features.astro:e0j4yj-${__psIdx}`}>
+            <h3 class="text-[22px] font-semibold leading-[28.6px] text-foreground" data-ps={`src/components/home/Features.astro:u0m940-${__psIdx}`}>{s.title}</h3>
+            <p class="mt-2 text-[16px] leading-[25.6px] text-muted-foreground" data-ps={`src/components/home/Features.astro:13ykrg-${__psIdx}`}>{s.text}</p>
+            <span class="mt-5 inline-flex items-center gap-2 text-[15px] font-medium text-secondary" data-ps={`src/components/home/Features.astro:ggy8rp-${__psIdx}`}>
+              <span class="h-2 w-2 rounded-full bg-primary" data-ps={`src/components/home/Features.astro:ggy8sb-${__psIdx}`}></span>
+              Explore Service
+            </span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,118 @@
+---
+import { env } from 'cloudflare:workers';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+export const prerender = false;
+
+const PHONE = '+1 (912) 259-9952';
+
+if (Astro.request.method !== 'POST') {
+  return Astro.redirect('/');
+}
+
+Astro.response.headers.set('Cache-Control', 'no-store');
+
+const form = await Astro.request.formData();
+const email = (form.get('email')?.toString() ?? '').trim().toLowerCase();
+const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+type Outcome = 'subscribed' | 'already' | 'invalid' | 'partial' | 'failed';
+let outcome: Outcome = 'failed';
+
+if (!emailOk) {
+  outcome = 'invalid';
+} else if (env.DB) {
+  let isNew = false;
+  let saved = false;
+  try {
+    const result = await env.DB
+      .prepare('INSERT OR IGNORE INTO subscribers (email) VALUES (?)')
+      .bind(email)
+      .run();
+    saved = true;
+    isNew = (result.meta?.changes ?? 0) > 0;
+  } catch (error) {
+    console.error('Subscriber save failed:', error);
+  }
+
+  if (saved && !isNew) {
+    outcome = 'already';
+  } else if (saved) {
+    let emailed = false;
+    if (env.EMAIL_SERVICE) {
+      try {
+        const esResponse = await env.EMAIL_SERVICE.fetch('https://internal/send', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Origin': Astro.url.origin,
+          },
+          body: JSON.stringify({
+            projectId: env.SITE_ID,
+            email,
+            name: 'Newsletter subscriber',
+            subject: `New newsletter subscriber: ${email}`,
+            _formId: 'newsletter',
+            subscriberEmail: email,
+          }),
+        });
+        emailed = esResponse.ok;
+        if (!esResponse.ok) console.error('Newsletter email failed:', esResponse.status);
+      } catch (error) {
+        console.error('Newsletter email error:', error);
+      }
+    }
+    outcome = emailed ? 'subscribed' : 'partial';
+  }
+}
+---
+
+<BaseLayout title="Newsletter Signup – Maverick's Car Care" description="Your newsletter signup to Maverick's Car Care.">
+  <section class="mx-auto flex max-w-[640px] flex-col items-start px-5 py-24 md:py-32" data-ps="src/pages/subscribe.astro:sg2kn">
+    {outcome === 'subscribed' && (
+      <>
+        <h1 class="text-[34px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px]" data-ps="src/pages/subscribe.astro:byhvaq">You're subscribed.</h1>
+        <p class="mt-5 text-[18px] leading-[28.8px] text-muted-foreground" data-ps="src/pages/subscribe.astro:cnzf0e">
+          Thanks for signing up. Occasional vehicle-care tips and workshop updates will be sent to {email}.
+        </p>
+      </>
+    )}
+    {outcome === 'already' && (
+      <>
+        <h1 class="text-[34px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px]" data-ps="src/pages/subscribe.astro:byhvar">You're already subscribed.</h1>
+        <p class="mt-5 text-[18px] leading-[28.8px] text-muted-foreground" data-ps="src/pages/subscribe.astro:cnzf0f">
+          {email} is already on our list, so there is nothing more to do.
+        </p>
+      </>
+    )}
+    {outcome === 'partial' && (
+      <>
+        <h1 class="text-[34px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px]" data-ps="src/pages/subscribe.astro:byhvas">Your email was saved.</h1>
+        <p class="mt-5 text-[18px] leading-[28.8px] text-muted-foreground" data-ps="src/pages/subscribe.astro:b1q7yv">
+          We could not send the signup alert, but your email is on our list. You can also call us at {PHONE}.
+        </p>
+      </>
+    )}
+    {outcome === 'invalid' && (
+      <>
+        <h1 class="text-[34px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px]" data-ps="src/pages/subscribe.astro:byhvat">Please enter a valid email.</h1>
+        <p class="mt-5 text-[18px] leading-[28.8px] text-muted-foreground" data-ps="src/pages/subscribe.astro:b1q7yu">
+          Go back and enter an email address such as name@example.com.
+        </p>
+      </>
+    )}
+    {outcome === 'failed' && (
+      <>
+        <h1 class="text-[34px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px]" data-ps="src/pages/subscribe.astro:byhvau">We could not sign you up.</h1>
+        <p class="mt-5 text-[18px] leading-[28.8px] text-muted-foreground" data-ps="src/pages/subscribe.astro:b1q7yt">
+          Please try again in a moment, or call us at {PHONE}.
+        </p>
+      </>
+    )}
+    <div class="mt-9 flex flex-wrap gap-[10px]" data-ps="src/pages/subscribe.astro:mxp3dc">
+      <a href={outcome === 'invalid' ? '/#newsletter' : '/'} class="inline-flex h-[48px] items-center rounded-full bg-primary px-[30px] text-[16px] font-medium text-primary-foreground no-underline transition-colors hover:bg-primary-hover" data-ps="src/pages/subscribe.astro:jrxbq7">
+        {outcome === 'invalid' ? 'Try again' : 'Back to homepage'}
+      </a>
+    </div>
+  </section>
+</BaseLayout>

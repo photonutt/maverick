@@ -1,0 +1,128 @@
+---
+import { env } from 'cloudflare:workers';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+export const prerender = false;
+
+const SERVICES = [
+  'Routine Servicing & Maintenance',
+  'Brakes & Suspension',
+  'Tires & Wheel Alignment',
+  'Diagnostics & Electrical',
+  'Air Conditioning & Cooling',
+  'Engine & Transmission',
+  'Not sure / Other',
+];
+const PHONE = '+1 (912) 259-9952';
+
+if (Astro.request.method !== 'POST') {
+  return Astro.redirect('/');
+}
+
+Astro.response.headers.set('Cache-Control', 'no-store');
+
+const form = await Astro.request.formData();
+const field = (key: string) => (form.get(key)?.toString() ?? '').trim();
+const name = field('name');
+const email = field('email');
+const phone = field('phone');
+const vehicle = field('vehicle');
+const service = field('service');
+const preferredDate = field('date');
+
+const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+const dateOk = preferredDate === '' || /^\d{4}-\d{2}-\d{2}$/.test(preferredDate);
+const valid = Boolean(name && emailOk && phone && vehicle && SERVICES.includes(service) && dateOk);
+
+type Outcome = 'saved' | 'invalid' | 'partial' | 'failed';
+let outcome: Outcome = 'failed';
+
+if (!valid) {
+  outcome = 'invalid';
+} else if (env.DB) {
+  let saved = false;
+  try {
+    await env.DB
+      .prepare('INSERT INTO appointments (name, email, phone, vehicle, service, preferred_date) VALUES (?, ?, ?, ?, ?, ?)')
+      .bind(name, email, phone, vehicle, service, preferredDate || null)
+      .run();
+    saved = true;
+  } catch (error) {
+    console.error('Appointment save failed:', error);
+  }
+
+  let emailed = false;
+  if (env.EMAIL_SERVICE) {
+    try {
+      const esResponse = await env.EMAIL_SERVICE.fetch('https://internal/send', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Origin': Astro.url.origin,
+        },
+        body: JSON.stringify({
+          projectId: env.SITE_ID,
+          email,
+          name,
+          subject: `New appointment request from ${name}`,
+          _formId: 'appointment',
+          phone,
+          vehicle,
+          service,
+          preferredDate: preferredDate || 'Not specified',
+        }),
+      });
+      emailed = esResponse.ok;
+      if (!esResponse.ok) console.error('Appointment email failed:', esResponse.status);
+    } catch (error) {
+      console.error('Appointment email error:', error);
+    }
+  }
+
+  if (saved && emailed) outcome = 'saved';
+  else if (saved) outcome = 'partial';
+  else outcome = 'failed';
+}
+---
+
+<BaseLayout title="Appointment Request – Maverick's Car Care" description="Your appointment request to Maverick's Car Care.">
+  <section class="mx-auto flex max-w-[640px] flex-col items-start px-5 py-24 md:py-32" data-ps="src/pages/appointment.astro:b3903y">
+    {outcome === 'saved' && (
+      <>
+        <h1 class="text-[34px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px]" data-ps="src/pages/appointment.astro:ujihk2">Thanks, {name}. We have your request.</h1>
+        <p class="mt-5 text-[18px] leading-[28.8px] text-muted-foreground" data-ps="src/pages/appointment.astro:kp8hm4">
+          We received your {service} request for your {vehicle}{preferredDate ? ` on ${preferredDate}` : ''}. We'll confirm availability at {email}.
+        </p>
+      </>
+    )}
+    {outcome === 'partial' && (
+      <>
+        <h1 class="text-[34px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px]" data-ps="src/pages/appointment.astro:ujihk1">Your request was saved.</h1>
+        <p class="mt-5 text-[18px] leading-[28.8px] text-muted-foreground" data-ps="src/pages/appointment.astro:kp8hm3">
+          We could not send the email alert, so please call us at {PHONE} to confirm your appointment.
+        </p>
+      </>
+    )}
+    {outcome === 'invalid' && (
+      <>
+        <h1 class="text-[34px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px]" data-ps="src/pages/appointment.astro:ujihk0">Some details are missing.</h1>
+        <p class="mt-5 text-[18px] leading-[28.8px] text-muted-foreground" data-ps="src/pages/appointment.astro:kp8hm2">
+          Please go back and check your name, email, phone, vehicle and service, then send the request again.
+        </p>
+      </>
+    )}
+    {outcome === 'failed' && (
+      <>
+        <h1 class="text-[34px] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground md:text-[46px]" data-ps="src/pages/appointment.astro:ujihjz">We could not save your request.</h1>
+        <p class="mt-5 text-[18px] leading-[28.8px] text-muted-foreground" data-ps="src/pages/appointment.astro:kp8hm1">
+          Please try again in a moment, or call us at {PHONE}.
+        </p>
+      </>
+    )}
+    <div class="mt-9 flex flex-wrap gap-[10px]" data-ps="src/pages/appointment.astro:mxgpwl">
+      <a href={outcome === 'invalid' ? '/#booking' : '/'} class="inline-flex h-[48px] items-center rounded-full bg-primary px-[30px] text-[16px] font-medium text-primary-foreground no-underline transition-colors hover:bg-primary-hover" data-ps="src/pages/appointment.astro:4nn8ly">
+        {outcome === 'invalid' ? 'Back to the form' : 'Back to homepage'}
+      </a>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,97 @@
+---
+// Hero: full-bleed photo under navy gradients, headline, CTAs, checklist and booking card
+---
+
+<section class="relative isolate overflow-hidden bg-dark-background text-dark-foreground lg:min-h-[692px]" data-ps="src/components/home/Hero.astro:c6309">
+  <img src="https://pagesmith-cdn.com/dfa35066/images/veMHJOwfIB8Ws2uCgUaVYeXmsY8-a5c711-512.webp" alt="" width="1600" height="900" class="absolute inset-0 -z-20 h-full w-full object-cover" data-ps="src/components/home/Hero.astro:fibi84" />
+  <div class="absolute inset-0 -z-10 bg-[linear-gradient(100deg,rgba(15,31,53,0.97)_0%,rgba(15,31,53,0.88)_48%,rgba(15,31,53,0.55)_100%)]" data-ps="src/components/home/Hero.astro:ecxgf6"></div>
+  <div class="absolute inset-0 -z-10 bg-[radial-gradient(45%_60%_at_85%_100%,rgba(255,94,20,0.28)_0%,rgba(15,31,53,0)_100%)]" data-ps="src/components/home/Hero.astro:ecxgf7"></div>
+
+  <div class="mx-auto grid max-w-[1200px] items-center gap-12 px-5 py-20 md:py-28 lg:grid-cols-[minmax(0,1fr)_441px] lg:py-[120px]" data-ps="src/components/home/Hero.astro:ecxgf8">
+    <div class="min-w-0 max-w-[640px]" data-ps="src/components/home/Hero.astro:ecxgf9">
+      <div class="inline-flex h-[42px] items-center gap-3 rounded-full border border-[rgba(255,255,255,0.14)] pl-[7px] pr-4" data-ps="src/components/home/Hero.astro:ecxgfa">
+        <span class="grid h-7 w-7 place-items-center rounded-full bg-primary" data-ps="src/components/home/Hero.astro:z1i1xi">
+          <svg class="h-4 w-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        </span>
+        <span class="text-[14px] font-medium text-white" data-ps="src/components/home/Hero.astro:z1i1xh">YOUR TRUSTED LOCAL AUTO WORKSHOP</span>
+      </div>
+
+      <h1 class="mt-7 text-[34px] font-semibold leading-[1.05] tracking-[-0.02em] text-white min-[400px]:text-[40px] md:text-[52px] xl:text-[64px] xl:tracking-[-1.28px]" data-ps="src/components/home/Hero.astro:p3vdzt">
+        Reliable Car Care. Without the Guesswork.
+      </h1>
+
+      <p class="mt-6 max-w-[600px] text-[18px] leading-[28.8px] text-[rgba(255,255,255,0.75)]" data-ps="src/components/home/Hero.astro:6uykmz">
+        From routine maintenance to complex repairs, Maverick's Car Care helps keep your vehicle running smoothly with clear advice, careful workmanship, and service you can feel confident about.
+      </p>
+
+      <div class="mt-9 flex flex-wrap gap-[10px]" data-ps="src/components/home/Hero.astro:ecxgfb">
+        <a href="https://cal.com/maverickscarcare" target="_blank" rel="noopener" class="inline-flex h-[48px] items-center gap-[10px] rounded-full bg-primary px-[30px] text-[16px] font-medium text-primary-foreground no-underline shadow-[0_10px_24px_-10px_rgba(255,94,20,0.7)] transition-colors hover:bg-primary-hover" data-ps="src/components/home/Hero.astro:8zc17">
+          <span class="h-2 w-2 rounded-full bg-white/90" data-ps="src/components/home/Hero.astro:z1i1xg"></span>
+          <span data-ps="src/components/home/Hero.astro:z1i1xf">Book Maintenance</span>
+        </a>
+        <a href="/services" class="inline-flex h-[48px] items-center gap-[10px] rounded-full border-[1.5px] border-[rgba(255,255,255,0.35)] bg-[rgba(255,255,255,0.08)] px-[30px] text-[16px] font-medium text-white no-underline backdrop-blur-[8px] transition-colors hover:bg-[rgba(255,255,255,0.16)]" data-ps="src/components/home/Hero.astro:8zc1t">
+          <span class="h-2 w-2 rounded-full bg-primary" data-ps="src/components/home/Hero.astro:z1i1xe"></span>
+          <span data-ps="src/components/home/Hero.astro:z1i1xd">Explore Our Services</span>
+        </a>
+      </div>
+
+      <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-[15px] text-[rgba(255,255,255,0.85)]">
+        {['Clear recommendations', 'Friendly technicians', 'Quality-focused repairs'].map((item, __psIdx) => (
+          <li class="flex items-center gap-2" data-ps={`src/components/home/Hero.astro:ax8gov-${__psIdx}`}>
+            <span class="grid h-[22px] w-[22px] place-items-center rounded-full bg-primary" data-ps={`src/components/home/Hero.astro:z1i1xc-${__psIdx}`}>
+              <svg class="h-3 w-3 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            </span>
+            <span data-ps={`src/components/home/Hero.astro:z1i1xb-${__psIdx}`}>{item}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <div id="booking" class="w-full min-w-0 rounded-[20px] bg-white p-6 text-foreground shadow-[0_20px_50px_rgba(0,0,0,0.25)] sm:p-8" data-ps="src/components/home/Hero.astro:ecxgfc">
+      <h3 class="text-[22px] font-semibold leading-[28.6px] text-foreground" data-ps="src/components/home/Hero.astro:qcmadb">Tell Us About Your Vehicle</h3>
+      <p class="mt-1 text-[14px] text-muted-foreground" data-ps="src/components/home/Hero.astro:6uykmy">Request a time and we'll confirm availability.</p>
+
+      <form method="POST" action="/appointment/" class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <input type="hidden" name="_formId" value="appointment" />
+        <label class="flex flex-col gap-2" data-ps="src/components/home/Hero.astro:r0gxmx">
+          <span class="text-[13px] font-medium text-foreground" data-ps="src/components/home/Hero.astro:z1i1xa">Name</span>
+          <input type="text" name="name" required placeholder="Your name" class="h-[52px] w-full rounded-[15px] border-0 bg-surface px-[18px] text-[16px] text-foreground placeholder:text-muted-foreground focus:outline-2 focus:outline-primary" />
+        </label>
+        <label class="flex flex-col gap-2" data-ps="src/components/home/Hero.astro:r0gxmy">
+          <span class="text-[13px] font-medium text-foreground" data-ps="src/components/home/Hero.astro:z1i1wo">Email</span>
+          <input type="email" name="email" required placeholder="you@email.com" class="h-[52px] w-full rounded-[15px] border-0 bg-surface px-[18px] text-[16px] text-foreground placeholder:text-muted-foreground focus:outline-2 focus:outline-primary" />
+        </label>
+        <label class="flex flex-col gap-2" data-ps="src/components/home/Hero.astro:r0gxmz">
+          <span class="text-[13px] font-medium text-foreground" data-ps="src/components/home/Hero.astro:z1i1wn">Phone</span>
+          <input type="tel" name="phone" required placeholder="+1 (555) 000-0000" class="h-[52px] w-full rounded-[15px] border-0 bg-surface px-[18px] text-[16px] text-foreground placeholder:text-muted-foreground focus:outline-2 focus:outline-primary" />
+        </label>
+        <label class="flex flex-col gap-2" data-ps="src/components/home/Hero.astro:r0gxn0">
+          <span class="text-[13px] font-medium text-foreground" data-ps="src/components/home/Hero.astro:z1i1wm">Vehicle Make &amp; Model</span>
+          <input type="text" name="vehicle" required placeholder="e.g. Toyota Corolla" class="h-[52px] w-full rounded-[15px] border-0 bg-surface px-[18px] text-[16px] text-foreground placeholder:text-muted-foreground focus:outline-2 focus:outline-primary" />
+        </label>
+        <label class="flex flex-col gap-2" data-ps="src/components/home/Hero.astro:r0gxn1">
+          <span class="text-[13px] font-medium text-foreground" data-ps="src/components/home/Hero.astro:z1i1wl">Service Needed</span>
+          <select name="service" required class="h-[52px] w-full rounded-[15px] border-0 bg-surface px-[18px] text-[16px] text-foreground focus:outline-2 focus:outline-primary">
+            <option value="">Select a service</option>
+            <option value="Routine Servicing &amp; Maintenance">Routine Servicing &amp; Maintenance</option>
+            <option value="Brakes &amp; Suspension">Brakes &amp; Suspension</option>
+            <option value="Tires &amp; Wheel Alignment">Tires &amp; Wheel Alignment</option>
+            <option value="Diagnostics &amp; Electrical">Diagnostics &amp; Electrical</option>
+            <option value="Air Conditioning &amp; Cooling">Air Conditioning &amp; Cooling</option>
+            <option value="Engine &amp; Transmission">Engine &amp; Transmission</option>
+            <option value="Not sure / Other">Not sure / Other</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-2" data-ps="src/components/home/Hero.astro:r0gxn2">
+          <span class="text-[13px] font-medium text-foreground" data-ps="src/components/home/Hero.astro:z1i1wk">Preferred Date</span>
+          <input type="date" name="date" class="h-[52px] w-full rounded-[15px] border-0 bg-surface px-[18px] text-[16px] text-foreground focus:outline-2 focus:outline-primary" />
+        </label>
+        <button type="submit" class="mt-2 inline-flex h-[48px] w-full items-center justify-center gap-[10px] rounded-full bg-primary text-[16px] font-medium text-primary-foreground shadow-[0_10px_24px_-10px_rgba(255,94,20,0.7)] transition-colors hover:bg-primary-hover sm:col-span-2" data-ps="src/components/home/Hero.astro:c0ayua">
+          <span class="h-2 w-2 rounded-full bg-white/90" data-ps="src/components/home/Hero.astro:z1i1wj"></span>
+          <span data-ps="src/components/home/Hero.astro:z1i1wi">Request an Appointment</span>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+

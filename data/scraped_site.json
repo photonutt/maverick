@@ -1,0 +1,183 @@
+{
+  "success": true,
+  "url": "https://maverickscarcare.framer.website/",
+  "structured": {
+    "title": "Maverick's Car Care | Reliable Car Care Without the Guesswork",
+    "description": "Maverick's Car Care provides auto repair and vehicle maintenance in Statesboro, GA, with clear explanations, honest recommendations, and customer-focused service.",
+    "url": "https://maverickscarcare.framer.website/",
+    "imageCount": 88,
+    "branding": {
+      "colors": {
+        "primary": "#FF5E14",
+        "secondary": "#172B45",
+        "accent": "#FF5E14",
+        "background": "#FFFFFF",
+        "textPrimary": "#172B45",
+        "link": "#FF5E14"
+      },
+      "typography": {
+        "fontFamilies": {
+          "primary": "Outfit",
+          "heading": "Outfit"
+        },
+        "fontStacks": {
+          "heading": [
+            "Outfit",
+            "sans-serif"
+          ],
+          "body": [
+            "sans-serif"
+          ],
+          "paragraph": [
+            "Outfit",
+            "sans-serif"
+          ]
+        },
+        "fontSizes": {
+          "h1": "64px",
+          "h2": "46px",
+          "body": "14px",
+          "h3": "22px"
+        }
+      },
+      "spacing": {
+        "baseUnit": 4,
+        "borderRadius": "15px"
+      },
+      "logo": "https://framerusercontent.com/images/jApi9sJlf7nuS0FT2ALTyD7zvkU.svg?width=1871&height=734",
+      "favicon": "https://framerusercontent.com/images/sfWtgOOdWrXxynkgJg8NnpaEXBY.png",
+      "faviconCdn": "https://pagesmith-cdn.com/dfa35066/images/sfWtgOOdWrXxynkgJg8NnpaEXBY-190cdb-64.webp"
+    },
+    "pages": [
+      {
+        "slug": "index",
+        "path": "/",
+        "title": "Maverick's Car Care | Reliable Car Care Without the Guesswork",
+        "file": "data/pages/index.md"
+      }
+    ],
+    "availablePages": [
+      {
+        "path": "/services/",
+        "label": "Services",
+        "slug": "services",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/about/",
+        "label": "About",
+        "slug": "about",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/contact/",
+        "label": "Contact",
+        "slug": "contact",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/privacy-policy/",
+        "label": "Privacy Policy",
+        "slug": "privacy-policy",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/terms/",
+        "label": "Terms",
+        "slug": "terms",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/404/",
+        "label": "404",
+        "slug": "404",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/services/routine-servicing-maintenance/",
+        "label": "Routine Servicing Maintenance",
+        "slug": "services-routine-servicing-maintenance",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/services/"
+      },
+      {
+        "path": "/services/brakes-suspension/",
+        "label": "Brakes Suspension",
+        "slug": "services-brakes-suspension",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/services/"
+      },
+      {
+        "path": "/services/tires-wheel-alignment/",
+        "label": "Tires Wheel Alignment",
+        "slug": "services-tires-wheel-alignment",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/services/"
+      },
+      {
+        "path": "/services/diagnostics-electrical/",
+        "label": "Diagnostics Electrical",
+        "slug": "services-diagnostics-electrical",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/services/"
+      },
+      {
+        "path": "/services/air-conditioning-cooling/",
+        "label": "Air Conditioning Cooling",
+        "slug": "services-air-conditioning-cooling",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/services/"
+      },
+      {
+        "path": "/services/engine-transmission/",
+        "label": "Engine Transmission",
+        "slug": "services-engine-transmission",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/services/"
+      }
+    ],
+    "siteStructure": {
+      "mainNavPaths": [
+        "/services/",
+        "/about/",
+        "/contact/"
+      ],
+      "footerPaths": [
+        "/privacy-policy/",
+        "/terms/"
+      ],
+      "otherLanguageRoots": []
+    },
+    "pageInventory": "3 main navigation pages; 3 other pages; Services (6 pages)"
+  },
+  "metadata": {
+    "scraper": "firecrawl-crawl-endpoint",
+    "timestamp": "2026-12-22T23:37:09.556Z",
+    "homepageContentLength": 9779,
+    "imageCount": 88,
+    "hasBranding": true,
+    "hasElementorEnrichment": false,
+    "hasVisibleIr": false,
+    "pagesDiscovered": 12,
+    "pagesScraped": 1,
+    "language": "en",
+    "screenshotUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-e8379175-1252-442c-8772-0ce74e529c31.png?GoogleAccessId=fire-engine%40firecrawl.iam.gserviceaccount.com&Expires=1798587418&Signature=rRXr5k3u1pLx4jKQJN5kgHyB%2BU7O5V%2FiVbmQHPPVUtcxJsfnpwRTx2GO1i5phLygSKXFEXmnaede9aZ6141IvfoLcnP2LVUfaQKCxNybXi7GWrVZziKOyCnnpiP4LQzaSq3opecRhdExmJo2IlFhSgZIuV%2BPGKkdfIFZxKFpS0E2DgcDcND0G8iMrZr3J0Z%2F1GhexHHz9mrvRU2oFT4BQDu9X0ogxLkBTUVrqX0nahuYnwDp4GFPOLz1EPIRd4a%2BU2dLSA%2Bi4vXp0KU9EQCLX2oNu88ewHEjJadMvSQNGcX4IEwE8Y5NFXKNaG2u49M0TLu6pMI3z9e7dbiSDW1b%2Fg%3D%3D",
+    "viewportScreenshots": [
+      "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-3cb39587-b050-426f-ab99-dc15cc02b384.png?GoogleAccessId=fire-engine%40firecrawl.iam.gserviceaccount.com&Expires=1798587419&Signature=qAwv2VfgQ4S70XrVpY32wvxXIZUc5v9vVTpaqL7vTdWq9K99YkEh0CTglfokc3ejBIge7C6fmaPwVNwpScW58ZZXdWQoqWXRzMUC0KzHRy7U2Va1BCFYU5SfZMUqlOVj1Tskz8o6QnhuDWhy%2B7NbXpkgvtYVbVtyhj1ivEAJ1oqy7Qt9wNje3Rcp6qG0IJWJ7gx0jlrwt7Ywelm%2BUf%2FKtSx38UlxljwzriO0hsmQvMY70LiJwCiPiQBOhx3NHpWaW2UrLgVGgjwEwetAi9MfHrkCimwpyQ434WOcWsi0fpHUDCq3Z%2BpyqIIc7GAfdhXqUNexGKeTsekskC5VE9oO0g%3D%3D",
+      "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-44c72ca5-facb-42ad-acfc-e6025761c96b.png?GoogleAccessId=fire-engine%40firecrawl.iam.gserviceaccount.com&Expires=1798587422&Signature=dOUklvQjvGMtwj9HRFpauN82YtY2p0gP0qU7hyV3%2FBVET5qsLGulHZ2nzxu71bqEEEvjwR4pSrfNjDzwWRy2kM2lT4d84f6JovhD1cZXZCyNePRjKoPkdU6GAM9Aayg0%2BKvqBcEju8zYqQK95Hfnr1N0c%2BvLhHb0p16droVaN%2B5ZPz%2B%2Ft%2F9SVGkX%2BexZMEBVrkRQfKVYeh28CuLCp3UllzgxbmriTA36DUgvLbe6R0UU7y66oJTeDZSGEO%2BNcspxuoS8FzihU%2BH32JDc4chitUYXijLCsBq0VtDYvRghjOWrC6zqPka49kstrHjXvb1PXLBYTWTr0ysE3jNwfvq5pw%3D%3D",
+      "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-7aad4be0-6fae-4e14-afca-60ac98361051.png?GoogleAccessId=fire-engine%40firecrawl.iam.gserviceaccount.com&Expires=1798587426&Signature=tjiSm6O1KhT%2BjgwSz8c3kr8rlY9b9kmWS9Gp%2BM2cxavnEzJg8GElpFOfyOs0RFIyan5SHLX%2FsMbGDt4K4JO%2FqZBwc9NP5Jv0rl6ksmDTY1QUdoQOUE8uud2NpZxFXD5dcXSLZAmYnthGEMmqL0U2qeQAz2eYvlgceiL8VA%2B44zpB3NL%2BI75kmvFl6wXoYjPpMU%2FlCYaXFaxG16I5DffPIlLfb9snoPytInXGJA87p0MWaBnv9%2F2hSls9KKX6st9YaPVCkIv4dyFIBIGRVwHZLxLX8rF6iRZfcCW%2BdfXcB895AXiv%2BsWjKsh6QAfYo%2BBbG1zGIoI%2FZHc2HPuTqmT2QQ%3D%3D"
+    ]
+  }
+}
